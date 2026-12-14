@@ -1,0 +1,12 @@
+base: 'https://typo3v13.ddev.site/'
+languages:
+  -
+    title: English
+    enabled: true
+    languageId: 0
+    base: /
+    locale: en_US.UTF-8
+    navigationTitle: English
+    flag: us
+rootPageId: 2
+websiteTitle: ''

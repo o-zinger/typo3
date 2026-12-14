@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<xliff version="1.0">
+	<file source-language="en" target-language="en" datatype="plaintext" original="messages" date="2019-12-18UTC11:50:400" product-name="tx_remotejobs">
+		<body>
+            <trans-unit id="tx_remotejobs_domain_model_job.h2" xml:space="tx_remotejobs_domain_model_job.h2">
+                <source>Latest Job offer</source>
+            </trans-unit>
+            <trans-unit id="tx_remotejobs_domain_model_job.readmore" xml:space="tx_remotejobs_domain_model_job.h2">
+                <source>read more</source>
+            </trans-unit>
+            <trans-unit id="tx_remotejobs_domain_model_job.nojobs" xml:space="tx_remotejobs_domain_model_job.nojobs">
+                <source>No job offers at the moment</source>
+            </trans-unit>
+            tx_remotejobs_domain_model_job
+            <trans-unit id="tx_remotejobs_domain_model_job.nojobs" xml:space="tx_remotejobs_domain_model_job.tx_remotejobs_domain_model_job">
+                <source>job offers at the moment</source>
+            </trans-unit>
+            <trans-unit id="tx_remotejobs_domain_model_job.date" xml:space="tx_remotejobs_domain_model_job.date">
+                <source>Date</source>
+            </trans-unit>
+            <trans-unit id="tx_remotejobs_domain_model_job.anytime" xml:space="tx_remotejobs_domain_model_job.anytime">
+                <source>Anytime</source>
+            </trans-unit>
+		</body>
+	</file>
+</xliff>

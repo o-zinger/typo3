@@ -1,0 +1,158 @@
+<f:asset.css identifier="content-block-css-blueways-blueways/carousel" href="{cb:assetPath()}/frontend.css"/>
+<f:asset.script identifier="content-block-js-blueways-blueways/carousel" src="{cb:assetPath()}/frontend.js"/>
+
+    <f:if condition="{data.contents} || {data.show_contents} != 1">
+        <f:if condition="{data.show_contents} == 1">
+            <div class="contentCarouselText">{data.contents -> f:format.html()}</div>
+        </f:if>
+    </f:if>
+
+    <div class="slider-wrapper">
+        <button class="nav-button prev" onclick="prevSlide()">❮</button>
+        <button class="nav-button next" onclick="nextSlide()">❯</button>
+
+        <div class="slider-track" id="sliderTrack">
+            <f:for each="{data.record_select}" as="newsItem">
+                <div class="slide">
+                    <h3>{newsItem.title}</h3>
+                    <f:format.date >{newsItem.datetime}</f:format.date>
+                    <h3>{newsItem.header}</h3>
+                    <p>{newsItem.teaser}</p>
+                    {newsItem.bodytext -> f:format.html()}
+                    <hr>
+                    <f:if condition="{newsItem.CType} == 'textmedia' ">
+                        <f:then>
+                            <f:for each="{blueways:getContentImages(contentUid: newsItem.uid)}" as="fileReference" iteration="iterator">
+                                <f:if condition="{iterator.isFirst}">
+                                    <f:image
+                                            image="{fileReference}"
+                                            maxWidth="300"
+                                            class="news-image"
+                                            alt="{fileReference.alternative}"
+                                            title="{fileReference.title}" />
+                                </f:if>
+                            </f:for>
+                        </f:then>
+                        <f:else if="{newsItem.fal_media}">
+                            <f:for each="{blueways:getNewsImages(newsUid: newsItem.uid)}" as="fileReference" iteration="iterator">
+                                <f:if condition="{iterator.isFirst}">
+                                    <f:image
+                                            image="{fileReference}"
+                                            maxWidth="300"
+                                            class="news-image"
+                                            alt="{fileReference.alternative}"
+                                            title="{fileReference.title}" />
+                                </f:if>
+                            </f:for>
+                        </f:else>
+                    </f:if>
+                    <f:variable name="detailPid">editpid</f:variable>
+                    <a class="readmoreNewsSl" href="{detailPid}/{newsItem.path_segment}l">
+                        read more
+                    </a>
+                </div>
+            </f:for>
+        </div>
+        <div class="dots" id="dots"></div>
+    </div>
+
+    <f:if condition="{data.contents} || {data.show_contents} != 1">
+        <f:if condition="{data.show_contents} != 1">
+            <div class="contentCarouselText">{data.contents -> f:format.html()}</div>
+        </f:if>
+    </f:if>
+<script>
+    const track = document.getElementById('sliderTrack');
+    const slides = document.querySelectorAll('.slide');
+    const dotsContainer = document.getElementById('dots');
+
+    let currentIndex = 0;
+    let autoPlayInterval;
+    let isPlaying = true;
+    const totalSlides = slides.length;
+    const visibleSlides = 3;
+    const maxIndex = totalSlides - visibleSlides;
+
+    // Dots erstellen
+    for (let i = 0; i <= maxIndex; i++) {
+        const dot = document.createElement('div');
+        dot.className = 'dot';
+        if (i === 0) dot.classList.add('active');
+        dot.onclick = () => goToSlide(i);
+        dotsContainer.appendChild(dot);
+    }
+
+    const dots = document.querySelectorAll('.dot');
+
+    function updateSlider() {
+        const slideWidth = slides[0].offsetWidth;
+        const gap = 20;
+        const offset = -(currentIndex * (slideWidth + gap));
+        track.style.transform = `translateX(${offset}px)`;
+
+        // Update dots
+        dots.forEach((dot, i) => {
+            dot.classList.toggle('active', i === currentIndex);
+        });
+    }
+
+    function nextSlide() {
+        currentIndex = (currentIndex + 1) > maxIndex ? 0 : currentIndex + 1;
+        updateSlider();
+    }
+
+    function prevSlide() {
+        currentIndex = (currentIndex - 1) < 0 ? maxIndex : currentIndex - 1;
+        updateSlider();
+    }
+
+    function goToSlide(index) {
+        currentIndex = index;
+        updateSlider();
+        resetAutoPlay();
+    }
+
+    function startAutoPlay() {
+        autoPlayInterval = setInterval(nextSlide, 3000);
+        isPlaying = true;
+    }
+
+    function stopAutoPlay() {
+        clearInterval(autoPlayInterval);
+        isPlaying = false;
+    }
+
+    function toggleAutoPlay() {
+        if (isPlaying) {
+            stopAutoPlay();
+        } else {
+            startAutoPlay();
+        }
+    }
+
+    function resetAutoPlay() {
+        if (isPlaying) {
+            stopAutoPlay();
+            startAutoPlay();
+        }
+    }
+
+    function resetSlider() {
+        currentIndex = 0;
+        updateSlider();
+        resetAutoPlay();
+    }
+
+    // Responsive Update
+    window.addEventListener('resize', updateSlider);
+
+    // Auto-play starten
+    startAutoPlay();
+
+    // Pause bei Hover
+    track.addEventListener('mouseenter', stopAutoPlay);
+    track.addEventListener('mouseleave', () => {
+        if (isPlaying) startAutoPlay();
+    });
+
+</script>

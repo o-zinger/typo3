@@ -1,0 +1,6 @@
+# cat=basic/enable; type=string; label=XML-Quellen: URL, absoluter Pfad oder EXT:-Pfad, mehrere durch Komma getrennt
+xmlSource = https://xyzMeinSeite.xyz/publications.xml
+# cat=basic/enable; type=string; label=Import-Mapping: Name einer Datei in Configuration/Import/ (ohne .php) oder absoluter Pfad
+mapping = publications
+# cat=basic/enable; type=string; label= Page ID, to look in when fetching or saving records.
+storagePid = 1

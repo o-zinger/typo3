@@ -1,0 +1,16 @@
+plugin.tx_remotejobs {
+  view {
+    templateRootPaths.0 = EXT:remote_jobs/Resources/Private/Templates/
+    partialRootPaths.0 = EXT:remote_jobs/Resources/Private/Partials/
+    layoutRootPaths.0 = EXT:remote_jobs/Resources/Private/Layouts/
+  }
+
+  persistence {
+      storagePid = 3
+  }
+
+  settings {
+      debug = 1
+  }
+}
+

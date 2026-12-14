@@ -1,0 +1,62 @@
+<html
+    xmlns:f="http://typo3.org/ns/TYPO3/CMS/Fluid/ViewHelpers"
+    xmlns:cb="http://typo3.org/ns/TYPO3/CMS/ContentBlocks/ViewHelpers"
+    data-namespace-typo3-fluid="true"
+>
+
+<f:layout name="Preview"/>
+<f:section name="Header">
+    <cb:link.editRecord uid="{data.uid}" table="{data.mainType}">{data.header}</cb:link.editRecord>
+</f:section>
+
+<f:section name="Content">
+<f:switch expression="{data.select_slider}">
+    <f:case value="0">
+        <style>
+            ul{
+                display: inline-flex;
+            }
+            li{
+                list-style: none;
+            }
+            img{
+                vertical-align: baseline;
+            }
+        </style>
+        <f:for each="{data.slider}" as="carousel" iteration="iter">
+            <ul>
+                <f:for each="{carousel.image}" as="file">
+                    <li>
+                        <f:media  style="margin-right:5px"  file="{file}" width="100" height="75" alt="{file.alternative}" title="{file.title}" />
+                    </li>
+                </f:for>
+            </ul>
+        </f:for>
+    </f:case>
+    <f:case value="1">
+        <f:for each="{data.record_select}" as="newsItem">
+            <p>{newsItem.title}</p>
+            <p>{newsItem.header}</p>
+        </f:for>
+    </f:case>
+    <f:case value="2">
+        <f:for each="{data.carousel}" as="carousel" iteration="iter">
+            <f:for each="{carousel.image}" as="file">
+                <f:image style="margin-right:5px"  maxHeight="75"   image="{file}" alt="{file.alternative}" />
+            </f:for>
+        </f:for>
+    </f:case>
+    <f:case value="3">
+        <f:for each="{data.carousel_with_test}" as="carousel" iteration="iter">
+            <p><b>{carousel.title}</b><br>{carousel.content}</p>
+        </f:for>
+    </f:case>
+</f:switch>
+</f:section>
+<f:comment>
+    <!-- Uncomment to override preview footer -->
+    <f:section name="Footer">
+        My custom Footer
+    </f:section>
+</f:comment>
+</html>

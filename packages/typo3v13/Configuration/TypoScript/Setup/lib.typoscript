@@ -1,0 +1,25 @@
+lib.contentElement {
+    templateRootPaths {
+        100 = EXT:{$extKey}/Resources/Private/Templates/fluid_styled_content/
+    }
+    partialRootPaths {
+        100 = EXT:{$extKey}/Resources/Private/Partials/fluid_styled_content/
+    }
+    layoutRootPaths {
+        100 = EXT:{$extKey}/Resources/Private/Layouts/fluid_styled_content/
+    }
+}
+
+
+
+
+lib.dynamicContent = CONTENT
+lib.dynamicContent {
+  table = tt_content
+  select {
+    orderBy = sorting
+    where = {#colPos}={field:colPos}
+    where.insertData = 1
+  }
+  slide.field = slide
+}

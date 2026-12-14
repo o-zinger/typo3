@@ -1,0 +1,12 @@
+
+page.includeCSS {
+    sanIcon = EXT:linearicons_typo3/Resources/Public/Css/san-icon.css
+    linearicons = EXT:linearicons_typo3/Resources/Public/Css/linearicons.css
+}
+
+plugin.tx_linearicons_typo3 {
+    view {
+        templateRootPaths.0 = EXT:linearicons_typo3/Resources/Private/Templates/
+    }
+
+}

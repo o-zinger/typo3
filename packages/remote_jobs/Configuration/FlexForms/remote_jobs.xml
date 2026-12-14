@@ -1,0 +1,38 @@
+
+<T3DataStructure>
+    <sheets>
+        <sDEF>
+            <ROOT>
+                <sheetTitle>Funktion</sheetTitle>
+                <type>array</type>
+                <el>
+                    <settings.flexform.template>
+                        <label>Select a view</label>
+                        <config>
+                            <type>select</type>
+                            <renderType>selectSingle</renderType>
+                            <items>
+                                <numIndex index="0">
+                                    <numIndex index="0">Show Homepage</numIndex>
+                                    <numIndex index="1">homepage</numIndex>
+                                </numIndex>
+                                <numIndex index="1">
+                                    <numIndex index="0">Show Simplepage</numIndex>
+                                    <numIndex index="1">simplepage</numIndex>
+                                </numIndex>
+                            </items>
+                        </config>
+                    </settings.flexform.template>
+                    <settings.flexform.sidebar>
+                        <label>Show in Sidebar?</label>
+                        <config>
+                            <type>check</type>
+                        </config>
+                    </settings.flexform.sidebar>
+
+                </el>
+            </ROOT>
+        </sDEF>
+    </sheets>
+</T3DataStructure>
+

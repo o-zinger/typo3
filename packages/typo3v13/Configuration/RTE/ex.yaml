@@ -1,0 +1,12 @@
+editor:
+  config:
+    importModules:
+      - { module: '@san/linearicons_typo3/icon-picker.js', exports: [ 'IconPicker' ] }] }
+    contentsCss:
+      - "EXT:linearicons_typo3/Resources/Public/Css/san-icon.css"
+    htmlSupport:
+      allow:
+        - { name: 'span',  attributes: [ 'id' ], classes: true, styles: true, children: true }
+    toolbar:
+      items:
+        - iconPicker

@@ -1,0 +1,39 @@
+
+<html
+        xmlns:topwire="http://typo3.org/ns/Topwire/ViewHelpers"
+        data-namespace-typo3-fluid="true"
+>
+<f:layout name="Default" />
+<f:page.meta property="viewport">width=device-width, initial-scale=1.0</f:page.meta>
+<f:section name="Main">
+    <f:render partial="Header" arguments="{_all}" />
+    <main role="main">
+        <f:for each="{mainContent}" as="contentElement">
+            <f:comment>
+                <f:debug>{_all}</f:debug>
+                <ol>
+                    <li>{contentElement.data.uid} {contentElement.data.CType}</li>
+                    linearicons {contentElement.data.san_icon}
+                </ol>
+                <f:cObject typoscriptObjectPath="lib.dynamicContent" data="{colPos: 0}"/>
+            </f:comment>
+            <f:if condition="{contentElement.data.san_icon} || {contentElement.data.san_icon_withoutIcons}">
+
+                <f:if condition="{contentElement.data.useIconWizard}">
+                    <f:then>
+                        <span class="linearicons {contentElement.data.san_icon}"> </span>
+                    </f:then>
+                    <f:else>
+                        <span class="linearicons {contentElement.data.san_icon_withoutIcons}"> </span>
+                    </f:else>
+                </f:if>
+            </f:if>
+            <f:cObject
+                typoscriptObjectPath="tt_content.{contentElement.data.CType}"
+                data="{contentElement.data}"
+                table="tt_content"
+            />
+        </f:for>
+    </main>
+</f:section>
+

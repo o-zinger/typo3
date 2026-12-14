@@ -1,0 +1,5 @@
+@import "tailwindcss";
+
+@source "../../Private/Templates";
+@source "../../Private/Partials";
+@source "../../Private/Layouts";

@@ -1,0 +1,7 @@
+#RTE {
+   # default {
+       # preset = myDefault
+  #  }
+#}
+
+backend.customJavaScriptModule = @san/linearicons_typo3/icon-search.js

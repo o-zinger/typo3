@@ -1,0 +1,159 @@
+
+<f:asset.css identifier="content-block-css-blueways-blueways/carousel" href="{cb:assetPath()}/frontend.css"/>
+<style>
+    .innerContent{
+        width: 100%;
+        max-width: 1444px;
+        margin: auto;
+        position: relative;
+    }
+</style>
+
+<div id="c{data.uid}" class="frame innerContent frame-{data.frame_class} frame-type-{data.CType} frame-layout-{data.layout}{f:if(condition: data.space_before_class, then: ' frame-space-before-{data.space_before_class}')}{f:if(condition: data.space_after_class, then: ' frame-space-after-{data.space_after_class}')}">
+    <f:if condition="{data.contents} || {data.show_contents} != 1">
+        <f:if condition="{data.show_contents} == 1">
+            <div class="contentCarouselText">{data.contents -> f:format.html()}</div>
+        </f:if>
+    </f:if>
+            <div class="reviews">
+                <div class="reviewSlider">
+                    <div class="items">
+
+                        <f:for each="{data.carousel}" as="carousel" iteration="iter">
+                            <f:if condition="{carousel.image}">
+
+                                <div class="item
+                                      {f:if(condition: iter.isLast, then: 'prev')}
+                                      {f:if(condition: '{iter.isFirst}', then: 'active')}
+                                      {f:if(condition: '{iter.index} == 1', then: 'next')}
+                                    ">
+
+                                    <f:for each="{carousel.image}" as="file">
+                                    <f:if condition="{file.link}">
+                                        <f:then>
+                                            <f:link.typolink parameter="{file.link}">
+                                                <f:image image="{file}" alt="{file.alternative}" />
+                                            </f:link.typolink>
+                                        </f:then>
+                                        <f:else>
+                                            <a rel="lightbox{data.uid}" data-fancybox="lightbox{data.uid}" href="{f:uri.image(image: file, maxWidth: 1600)}"  data-caption="{file.description}">
+                                                <f:image style="max-height: {data.height}px"  image="{file}" alt="{file.alternative}" />
+                                            </a>
+                                        </f:else>
+                                    </f:if>
+
+                                    <f:if condition="{file.description}">
+                                        <figcaption style="padding-top:.5rem" class="imgCaption">
+                                            {file.description}
+                                        </figcaption>
+                                    </f:if>
+                                </f:for>
+                                    <f:comment><span class="mediaCarousel_h1">{carousel.title}</span></f:comment>
+                                </div>
+
+                            </f:if>
+                        </f:for>
+
+                    </div>
+                    <div class="button-container">
+                        <div class="button">
+                            <i class=" fas fa-chevron-left"></i>
+                        </div>
+                        <div class="button">
+                            <i class=" fas fa-chevron-right"></i>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+    <f:if condition="{data.contents} || {data.show_contents} != 1">
+        <f:if condition="{data.show_contents} != 1">
+            <div class="contentCarouselText">{data.contents -> f:format.html()}</div>
+        </f:if>
+    </f:if>
+
+</div>
+
+<script>
+    const slides = document.querySelectorAll(".item");
+    const button = document.querySelectorAll(".button");
+
+
+    let current = 0;
+    let prev = slides.length - 1;
+    let next = 1;
+
+    for (let i = 0; i < button.length; i++) {
+        button[i].addEventListener("click", () => i === 0 ? gotoPrev() : gotoNext());
+    }
+
+    const gotoPrev = () => current > 0 ? gotoNum(current - 1) : gotoNum(slides.length - 1);
+
+    const gotoNext = () => current < slides.length - 1 ? gotoNum(current + 1) : gotoNum(0);
+
+    const gotoNum = number => {
+        current = number;
+        prev = current - 1;
+        next = current + 1;
+
+        for (let i = 0; i < slides.length; i++) {
+            slides[i].classList.remove("active");
+            slides[i].classList.remove("prev");
+            slides[i].classList.remove("next");
+        }
+
+        if (next === slides.length) {
+            next = 0;
+        }
+
+        if (prev === -1) {
+            prev = slides.length - 1;
+        }
+
+        slides[current].classList.add("active");
+        slides[prev].classList.add("prev");
+        slides[next].classList.add("next");
+    }
+
+</script>
+
+<script>
+    document.addEventListener("DOMContentLoaded", () => {
+
+        const slides = document.querySelectorAll(".reviews .item");
+        const buttons = document.querySelectorAll(".reviews .button");
+
+        if (!slides.length || buttons.length < 2) return;
+
+        let current = 0;
+
+        const updateSlides = (index) => {
+            const total = slides.length;
+
+            slides.forEach(slide =>
+                slide.classList.remove("active", "prev", "next")
+            );
+
+            const prev = (index - 1 + total) % total;
+            const next = (index + 1) % total;
+
+            slides[index].classList.add("active");
+            slides[prev].classList.add("prev");
+            slides[next].classList.add("next");
+
+            current = index;
+        };
+
+        buttons[0].addEventListener("click", () => {
+            updateSlides((current - 1 + slides.length) % slides.length);
+        });
+
+        buttons[1].addEventListener("click", () => {
+            updateSlides((current + 1) % slides.length);
+        });
+
+        updateSlides(0);
+
+    });
+</script>
+

@@ -1,0 +1,16 @@
+.claude/
+.ddev/
+.typo3-dev-companion/
+node_modules/
+.mcp.json
+vendor/
+var/
+public/_assets/*
+public/_assets_install/*
+public/typo3temp/*
+CLAUDE.md
+AGENTS.md
+Landing Page mit Scroll-Menü.html
+Praxis Bewegung – Landing Page.html
+.idea/
+packages/san-icons.zip

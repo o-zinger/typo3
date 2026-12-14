@@ -1,0 +1,18 @@
+base: 'https://typo3v13.ddev.site/'
+errorHandling:
+  -
+    errorCode: 404
+    errorHandler: LoginRedirect
+languages:
+  -
+    title: English
+    enabled: true
+    languageId: 0
+    base: /
+    locale: en_US.UTF-8
+    navigationTitle: English
+    flag: us
+    hreflang: ''
+    websiteTitle: ''
+rootPageId: 1
+websiteTitle: ''

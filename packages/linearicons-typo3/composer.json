@@ -1,0 +1,27 @@
+{
+  "name": "ksu/linearicons-typo3",
+  "description": "San icons für RTE, Backend und Frontend",
+  "license": "GPL-2.0-or-later",
+  "type": "typo3-cms-extension",
+  "authors": [
+    {
+      "name": "zinger",
+      "email": "no-email@blueways.de"
+    }
+  ],
+  "require": {
+
+  },
+
+  "extra": {
+    "typo3/cms": {
+      "extension-key": "linearicons_typo3"
+    }
+  },
+  "autoload": {
+    "psr-4": {
+      "KSU\\LinearIconsTypo3\\":  "Classes"
+    }
+  },
+  "version": "dev-local"
+}

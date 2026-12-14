@@ -1,0 +1,39 @@
+
+@import 'EXT:fluid_styled_content/Configuration/TypoScript/constants.typoscript'
+
+extKey = typo3v13
+
+
+##############################
+#### FLUID STYLED CONTENT ####
+##############################
+styles {
+    templates {
+        layoutRootPath = EXT:typo3v13/Resources/Private/Layouts/Page/
+        partialRootPath = EXT:typo3v13/Resources/Private/Partials/Page/
+        templateRootPath = EXT:typo3v13/Resources/Private/Templates/Page/
+    }
+}
+
+
+############
+### PAGE ###
+############
+page {
+     fluidtemplate {
+        layoutRootPath = EXT:typo3v13/Resources/Private/Layouts/Page/
+        partialRootPath = EXT:typo3v13/Resources/Private/Partials/Page/
+        templateRootPath = EXT:typo3v13/Resources/Private/Templates/Page/
+    }
+}
+
+
+styles.content.textmedia.linkWrap {
+   lightboxEnabled = 1
+   lightboxCssClass = fancybox
+   lightboxRelAttribute = fancybox-{field:uid}
+}
+
+styles.content.textmedia.maxW = 800
+styles.content.textmedia.maxWInText = 800
+styles.content.textmedia.linkWrap.width = 800

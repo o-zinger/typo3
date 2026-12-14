@@ -1,0 +1,54 @@
+
+{namespace ksu=KSU\Typo3v13\ViewHelpers}
+
+
+
+<f:if condition="{data.header}">
+    <f:switch expression="{data.header_layout}">
+        <f:case value="1">
+            <h1 class="{data.positionClass}">
+                {data.header}
+            </h1>
+        </f:case>
+        <f:case value="2">
+            <h2 class="{data.positionClass}">
+                {data.header}
+            </h2>
+        </f:case>
+        <f:case value="3">
+            <h3 class="{data.positionClass}">
+                {data.header}
+            </h3>
+        </f:case>
+        <f:case value="4">
+            <h4 class="{data.positionClass}">
+                h4 {data.header}
+            </h4>
+        </f:case>
+        <f:case value="5">
+            <h5 class="{data.positionClass}">
+                {data.header}
+            </h5>
+        </f:case>
+        <f:case value="100">
+            <f:comment> -- do not show header -- </f:comment>
+        </f:case>
+
+    </f:switch>
+</f:if>
+<div id="c{data.uid}" class="frame  frame-{data.frame_class} frame-type-{data.CType} frame-layout-{data.layout}{f:if(condition: data.space_before_class, then: ' frame-space-before-{data.space_before_class}')}{f:if(condition: data.space_after_class, then: ' frame-space-after-{data.space_after_class}')}">
+    <f:switch expression="{data.select_slider}">
+        <f:case value="0">
+            <f:render partial="Default" arguments="{_all}"/>
+        </f:case>
+        <f:case value="1">
+            <f:render partial="NewsSlider" arguments="{_all}"/>
+        </f:case>
+        <f:case value="2">
+            <f:render partial="Carousel2" arguments="{_all}"/>
+        </f:case>
+        <f:case value="3">
+            <f:render partial="Text" arguments="{_all}"/>
+        </f:case>
+    </f:switch>
+</div>

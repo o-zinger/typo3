@@ -1,0 +1,39 @@
+{
+  "compilerOptions": {
+    "target": "ES5",
+    "lib": [
+      "dom",
+      "scripthost",
+      "es2017",
+      "es2018",
+      "es2019"
+    ],
+    "module": "amd",
+    "sourceMap": false,
+    "removeComments": false,
+    "pretty": true,
+    "baseUrl": ".",
+    "moduleResolution": "node",
+    "alwaysStrict": true,
+    "downlevelIteration": true,
+    "experimentalDecorators": true,
+    "paths": {
+      "TYPO3/CMS/BwTeleport/*": [
+        "packages/typo3v13/Resources/Private/TypeScript/*",
+        "packages/typo3v13/Resources/Public/JavaScript/*"
+      ]
+    },
+    "typeRoots": [
+      "node_modules/@types",
+      "types"
+    ],
+    "outDir": "packages/typo3v13/Resources/Public/JavaScript"
+  },
+  "include": [
+    "packages/typo3v13/Resources/Private/TypeScript/*"
+  ],
+  "exclude": [
+    "node_modules",
+    "Configuration"
+  ]
+}

@@ -1,0 +1,90 @@
+<f:layout name="Default" />
+
+<f:section name="Main">
+
+    <f:comment><f:debug>{_all}</f:debug></f:comment>
+
+    <f:if condition="{settings.flexform.template} =='simplepage' ">
+        <f:then>
+            <div  class="frame frame-default frame-type-list frame-layout-0 jobs-wrap">
+                <h2><f:translate key="tx_remotejobs_domain_model_job.h2"/></h2>
+                <div class="jobs-wrap-flex">
+                    <f:if condition="{jobs}">
+                        <f:then>
+                            <f:for each="{jobs}" as="job">
+                                <div>
+                                    <f:if condition="{job.applicationDeadline} != 0">
+                                        <f:then><span><f:format.date format="d-m-Y">{job.applicationDeadline}</f:format.date></span></f:then>
+                                        <f:else> <f:translate key="tx_remotejobs_domain_model_job.anytime"/></f:else>
+                                    </f:if>
+                                    <h3><f:format.html>{job.title}</f:format.html></h3>
+                                    <a class="read-more-btn jobLink"  href="{job.publicationLink}" target="_blank"><f:translate key="tx_remotejobs_domain_model_job.readmore"/><span class="box-icon-icon linearicons-arrow-right"></span></a>
+
+                                    <f:comment>
+                                        <hr>
+                                        <f:link.action action="detail" arguments="{job: job.uid}">
+                                            {job.title}
+                                        </f:link.action>
+                                    </f:comment>
+                                </div>
+
+                            </f:for>
+                        </f:then>
+                        <f:else>
+                            <f:translate key="tx_remotejobs_domain_model_job.nojobs"/>
+                        </f:else>
+                    </f:if>
+
+                </div>
+            </div>
+        </f:then>
+        <f:else>
+            <f:if condition="{jobs}">
+                <f:then>
+                    <div class="frame frame-default frame-type-list frame-layout-0">
+                        <section id="results">
+                            <f:for each="{jobs}" as="job">
+                                <article class="result-item">
+                                    <header>
+                                        <h2>
+                                            <a href="{job.publicationLink}" class="edit jobLink" target="_blank" style="color:#0C66AD" >
+                                                <f:format.html> <span  style="color:#0C66AD">{job.title}</span></f:format.html>
+                                            </a>
+                                        </h2>
+                                    </header>
+                                    <div class="more">
+                                        <p>
+                                            <strong><f:translate key="tx_remotejobs_domain_model_job.date"/>: </strong>
+                                            <f:if condition="{job.applicationDeadline} != 0">
+                                                <f:then> <f:format.date format="d-m-Y">{job.applicationDeadline}</f:format.date></f:then>
+                                                <f:else> <f:translate key="tx_remotejobs_domain_model_job.anytime"/></f:else>
+                                            </f:if>
+                                        </p>
+                                    </div>
+
+                                </article>
+                            </f:for>
+                        </section>
+                    </div>
+                </f:then>
+                <f:else><f:translate key="tx_remotejobs_domain_model_job.nojobs"/></f:else>
+            </f:if>
+
+        </f:else>
+    </f:if>
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const lang = document.documentElement.lang;
+            const links = document.querySelectorAll(".jobLink");
+
+            links.forEach(function(link) {
+                if (lang === "de") {
+                    link.href = link.href.replace("job.html", "de/job.html");
+                } else if (lang === "en") {
+                    link.href = link.href.replace("job.html", "en/job.html");
+                }
+            });
+        });
+    </script>
+</f:section>
+

@@ -1,0 +1,4279 @@
+
+@font-face {
+    font-family:'st_icons';
+    font-weight:400;
+    font-style:normal;
+    src:url('./Linearicons.eot');
+    src:local(Linearicons),local(Linearicons),url('./Linearicons.woff') format("woff"),url('./Linearicons.ttf') format("truetype")
+}
+
+.text-center{
+    text-align: center;
+}
+
+.linearicons,[class^="san-icon--"],[class*=" san-icon--"] {
+    font-family:'st_icons'!important;
+    speak:none;
+    font-style:normal;
+    font-size: 2rem;
+    font-weight:400;
+    font-variant:normal;
+    text-transform:none;
+    line-height:1;
+    -webkit-font-smoothing:antialiased;
+    -moz-osx-font-smoothing:grayscale
+}
+.san-icon:before {
+    font-family:'st_icons'!important;
+    speak:none;
+    font-style:normal;
+    font-size: 2rem;
+    font-weight:400;
+    font-variant:normal;
+    text-transform:none;
+    line-height:1;
+    -webkit-font-smoothing:antialiased;
+    -moz-osx-font-smoothing:grayscale
+}
+
+.san-icon--home:before {
+    content:"\e900"
+}
+
+.san-icon--home2:before {
+    content:"\e901"
+}
+
+.san-icon--home3:before {
+    content:"\e902"
+}
+
+.san-icon--home4:before {
+    content:"\e903"
+}
+
+.san-icon--home5:before {
+    content:"\e904"
+}
+
+.san-icon--home6:before {
+    content:"\e905"
+}
+
+.san-icon--bathtub:before {
+    content:"\e906"
+}
+
+.san-icon--toothbrush:before {
+    content:"\e907"
+}
+
+.san-icon--bed:before {
+    content:"\e908"
+}
+
+.san-icon--couch:before {
+    content:"\e909"
+}
+
+.san-icon--chair:before {
+    content:"\e90a"
+}
+
+.san-icon--city:before {
+    content:"\e90b"
+}
+
+.san-icon--apartment:before {
+    content:"\e90c"
+}
+
+.san-icon--pencil:before {
+    content:"\e90d"
+}
+
+.san-icon--pencil2:before {
+    content:"\e90e"
+}
+
+.san-icon--pen:before {
+    content:"\e90f"
+}
+
+.san-icon--pencil3:before {
+    content:"\e910"
+}
+
+.san-icon--eraser:before {
+    content:"\e911"
+}
+
+.san-icon--pencil4:before {
+    content:"\e912"
+}
+
+.san-icon--pencil5:before {
+    content:"\e913"
+}
+
+.san-icon--feather:before {
+    content:"\e914"
+}
+
+.san-icon--feather2:before {
+    content:"\e915"
+}
+
+.san-icon--feather3:before {
+    content:"\e916"
+}
+
+.san-icon--pen2:before {
+    content:"\e917"
+}
+
+.san-icon--pen-add:before {
+    content:"\e918"
+}
+
+.san-icon--pen-remove:before {
+    content:"\e919"
+}
+
+.san-icon--vector:before {
+    content:"\e91a"
+}
+
+.san-icon--pen3:before {
+    content:"\e91b"
+}
+
+.san-icon--blog:before {
+    content:"\e91c"
+}
+
+.san-icon--brush:before {
+    content:"\e91d"
+}
+
+.san-icon--brush2:before {
+    content:"\e91e"
+}
+
+.san-icon--spray:before {
+    content:"\e91f"
+}
+
+.san-icon--paint-roller:before {
+    content:"\e920"
+}
+
+.san-icon--stamp:before {
+    content:"\e921"
+}
+
+.san-icon--tape:before {
+    content:"\e922"
+}
+
+.san-icon--desk-tape:before {
+    content:"\e923"
+}
+
+.san-icon--texture:before {
+    content:"\e924"
+}
+
+.san-icon--eye-dropper:before {
+    content:"\e925"
+}
+
+.san-icon--palette:before {
+    content:"\e926"
+}
+
+.san-icon--color-sampler:before {
+    content:"\e927"
+}
+
+.san-icon--bucket:before {
+    content:"\e928"
+}
+
+.san-icon--gradient:before {
+    content:"\e929"
+}
+
+.san-icon--gradient2:before {
+    content:"\e92a"
+}
+
+.san-icon--magic-wand:before {
+    content:"\e92b"
+}
+
+.san-icon--magnet:before {
+    content:"\e92c"
+}
+
+.san-icon--pencil-ruler:before {
+    content:"\e92d"
+}
+
+.san-icon--pencil-ruler2:before {
+    content:"\e92e"
+}
+
+.san-icon--compass:before {
+    content:"\e92f"
+}
+
+.san-icon--aim:before {
+    content:"\e930"
+}
+
+.san-icon--gun:before {
+    content:"\e931"
+}
+
+.san-icon--bottle:before {
+    content:"\e932"
+}
+
+.san-icon--drop:before {
+    content:"\e933"
+}
+
+.san-icon--drop-crossed:before {
+    content:"\e934"
+}
+
+.san-icon--drop2:before {
+    content:"\e935"
+}
+
+.san-icon--snow:before {
+    content:"\e936"
+}
+
+.san-icon--snow2:before {
+    content:"\e937"
+}
+
+.san-icon--fire:before {
+    content:"\e938"
+}
+
+.san-icon--lighter:before {
+    content:"\e939"
+}
+
+.san-icon--knife:before {
+    content:"\e93a"
+}
+
+.san-icon--dagger:before {
+    content:"\e93b"
+}
+
+.san-icon--tissue:before {
+    content:"\e93c"
+}
+
+.san-icon--toilet-paper:before {
+    content:"\e93d"
+}
+
+.san-icon--poop:before {
+    content:"\e93e"
+}
+
+.san-icon--umbrella:before {
+    content:"\e93f"
+}
+
+.san-icon--umbrella2:before {
+    content:"\e940"
+}
+
+.san-icon--rain:before {
+    content:"\e941"
+}
+
+.san-icon--tornado:before {
+    content:"\e942"
+}
+
+.san-icon--wind:before {
+    content:"\e943"
+}
+
+.san-icon--fan:before {
+    content:"\e944"
+}
+
+.san-icon--contrast:before {
+    content:"\e945"
+}
+
+.san-icon--sun-small:before {
+    content:"\e946"
+}
+
+.san-icon--sun:before {
+    content:"\e947"
+}
+
+.san-icon--sun2:before {
+    content:"\e948"
+}
+
+.san-icon--moon:before {
+    content:"\e949"
+}
+
+.san-icon--cloud:before {
+    content:"\e94a"
+}
+
+.san-icon--cloud-upload:before {
+    content:"\e94b"
+}
+
+.san-icon--cloud-download:before {
+    content:"\e94c"
+}
+
+.san-icon--cloud-rain:before {
+    content:"\e94d"
+}
+
+.san-icon--cloud-hailstones:before {
+    content:"\e94e"
+}
+
+.san-icon--cloud-snow:before {
+    content:"\e94f"
+}
+
+.san-icon--cloud-windy:before {
+    content:"\e950"
+}
+
+.san-icon--sun-wind:before {
+    content:"\e951"
+}
+
+.san-icon--cloud-fog:before {
+    content:"\e952"
+}
+
+.san-icon--cloud-sun:before {
+    content:"\e953"
+}
+
+.san-icon--cloud-lightning:before {
+    content:"\e954"
+}
+
+.san-icon--cloud-sync:before {
+    content:"\e955"
+}
+
+.san-icon--cloud-lock:before {
+    content:"\e956"
+}
+
+.san-icon--cloud-gear:before {
+    content:"\e957"
+}
+
+.san-icon--cloud-alert:before {
+    content:"\e958"
+}
+
+.san-icon--cloud-check:before {
+    content:"\e959"
+}
+
+.san-icon--cloud-cross:before {
+    content:"\e95a"
+}
+
+.san-icon--cloud-crossed:before {
+    content:"\e95b"
+}
+
+.san-icon--cloud-database:before {
+    content:"\e95c"
+}
+
+.san-icon--database:before {
+    content:"\e95d"
+}
+
+.san-icon--database-add:before {
+    content:"\e95e"
+}
+
+.san-icon--database-remove:before {
+    content:"\e95f"
+}
+
+.san-icon--database-lock:before {
+    content:"\e960"
+}
+
+.san-icon--database-refresh:before {
+    content:"\e961"
+}
+
+.san-icon--database-check:before {
+    content:"\e962"
+}
+
+.san-icon--database-history:before {
+    content:"\e963"
+}
+
+.san-icon--database-upload:before {
+    content:"\e964"
+}
+
+.san-icon--database-download:before {
+    content:"\e965"
+}
+
+.san-icon--server:before {
+    content:"\e966"
+}
+
+.san-icon--shield:before {
+    content:"\e967"
+}
+
+.san-icon--shield-check:before {
+    content:"\e968"
+}
+
+.san-icon--shield-alert:before {
+    content:"\e969"
+}
+
+.san-icon--shield-cross:before {
+    content:"\e96a"
+}
+
+.san-icon--lock:before {
+    content:"\e96b"
+}
+
+.san-icon--rotation-lock:before {
+    content:"\e96c"
+}
+
+.san-icon--unlock:before {
+    content:"\e96d"
+}
+
+.san-icon--key:before {
+    content:"\e96e"
+}
+
+.san-icon--key-hole:before {
+    content:"\e96f"
+}
+
+.san-icon--toggle-off:before {
+    content:"\e970"
+}
+
+.san-icon--toggle-on:before {
+    content:"\e971"
+}
+
+.san-icon--cog:before {
+    content:"\e972"
+}
+
+.san-icon--cog2:before {
+    content:"\e973"
+}
+
+.san-icon--wrench:before {
+    content:"\e974"
+}
+
+.san-icon--screwdriver:before {
+    content:"\e975"
+}
+
+.san-icon--hammer-wrench:before {
+    content:"\e976"
+}
+
+.san-icon--hammer:before {
+    content:"\e977"
+}
+
+.san-icon--saw:before {
+    content:"\e978"
+}
+
+.san-icon--axe:before {
+    content:"\e979"
+}
+
+.san-icon--axe2:before {
+    content:"\e97a"
+}
+
+.san-icon--shovel:before {
+    content:"\e97b"
+}
+
+.san-icon--pickaxe:before {
+    content:"\e97c"
+}
+
+.san-icon--factory:before {
+    content:"\e97d"
+}
+
+.san-icon--factory2:before {
+    content:"\e97e"
+}
+
+.san-icon--recycle:before {
+    content:"\e97f"
+}
+
+.san-icon--trash:before {
+    content:"\e980"
+}
+
+.san-icon--trash2:before {
+    content:"\e981"
+}
+
+.san-icon--trash3:before {
+    content:"\e982"
+}
+
+.san-icon--broom:before {
+    content:"\e983"
+}
+
+.san-icon--game:before {
+    content:"\e984"
+}
+
+.san-icon--gamepad:before {
+    content:"\e985"
+}
+
+.san-icon--joystick:before {
+    content:"\e986"
+}
+
+.san-icon--dice:before {
+    content:"\e987"
+}
+
+.san-icon--spades:before {
+    content:"\e988"
+}
+
+.san-icon--diamonds:before {
+    content:"\e989"
+}
+
+.san-icon--clubs:before {
+    content:"\e98a"
+}
+
+.san-icon--hearts:before {
+    content:"\e98b"
+}
+
+.san-icon--heart:before {
+    content:"\e98c"
+}
+
+.san-icon--star:before {
+    content:"\e98d"
+}
+
+.san-icon--star-half:before {
+    content:"\e98e"
+}
+
+.san-icon--star-empty:before {
+    content:"\e98f"
+}
+
+.san-icon--flag:before {
+    content:"\e990"
+}
+
+.san-icon--flag2:before {
+    content:"\e991"
+}
+
+.san-icon--flag3:before {
+    content:"\e992"
+}
+
+.san-icon--mailbox-full:before {
+    content:"\e993"
+}
+
+.san-icon--mailbox-empty:before {
+    content:"\e994"
+}
+
+.san-icon--at-sign:before {
+    content:"\e995"
+}
+
+.san-icon--envelope:before {
+    content:"\e996"
+}
+
+.san-icon--envelope-open:before {
+    content:"\e997"
+}
+
+.san-icon--paperclip:before {
+    content:"\e998"
+}
+
+.san-icon--paper-plane:before {
+    content:"\e999"
+}
+
+.san-icon--reply:before {
+    content:"\e99a"
+}
+
+.san-icon--reply-all:before {
+    content:"\e99b"
+}
+
+.san-icon--inbox:before {
+    content:"\e99c"
+}
+
+.san-icon--inbox2:before {
+    content:"\e99d"
+}
+
+.san-icon--outbox:before {
+    content:"\e99e"
+}
+
+.san-icon--box:before {
+    content:"\e99f"
+}
+
+.san-icon--archive:before {
+    content:"\e9a0"
+}
+
+.san-icon--archive2:before {
+    content:"\e9a1"
+}
+
+.san-icon--drawers:before {
+    content:"\e9a2"
+}
+
+.san-icon--drawers2:before {
+    content:"\e9a3"
+}
+
+.san-icon--drawers3:before {
+    content:"\e9a4"
+}
+
+.san-icon--eye:before {
+    content:"\e9a5"
+}
+
+.san-icon--eye-crossed:before {
+    content:"\e9a6"
+}
+
+.san-icon--eye-plus:before {
+    content:"\e9a7"
+}
+
+.san-icon--eye-minus:before {
+    content:"\e9a8"
+}
+
+.san-icon--binoculars:before {
+    content:"\e9a9"
+}
+
+.san-icon--binoculars2:before {
+    content:"\e9aa"
+}
+
+.san-icon--hdd:before {
+    content:"\e9ab"
+}
+
+.san-icon--hdd-down:before {
+    content:"\e9ac"
+}
+
+.san-icon--hdd-up:before {
+    content:"\e9ad"
+}
+
+.san-icon--floppy-disk:before {
+    content:"\e9ae"
+}
+
+.san-icon--disc:before {
+    content:"\e9af"
+}
+
+.san-icon--tape2:before {
+    content:"\e9b0"
+}
+
+.san-icon--printer:before {
+    content:"\e9b1"
+}
+
+.san-icon--shredder:before {
+    content:"\e9b2"
+}
+
+.san-icon--file-empty:before {
+    content:"\e9b3"
+}
+
+.san-icon--file-add:before {
+    content:"\e9b4"
+}
+
+.san-icon--file-check:before {
+    content:"\e9b5"
+}
+
+.san-icon--file-lock:before {
+    content:"\e9b6"
+}
+
+.san-icon--files:before {
+    content:"\e9b7"
+}
+
+.san-icon--copy:before {
+    content:"\e9b8"
+}
+
+.san-icon--compare:before {
+    content:"\e9b9"
+}
+
+.san-icon--folder:before {
+    content:"\e9ba"
+}
+
+.san-icon--folder-search:before {
+    content:"\e9bb"
+}
+
+.san-icon--folder-plus:before {
+    content:"\e9bc"
+}
+
+.san-icon--folder-minus:before {
+    content:"\e9bd"
+}
+
+.san-icon--folder-download:before {
+    content:"\e9be"
+}
+
+.san-icon--folder-upload:before {
+    content:"\e9bf"
+}
+
+.san-icon--folder-star:before {
+    content:"\e9c0"
+}
+
+.san-icon--folder-heart:before {
+    content:"\e9c1"
+}
+
+.san-icon--folder-user:before {
+    content:"\e9c2"
+}
+
+.san-icon--folder-shared:before {
+    content:"\e9c3"
+}
+
+.san-icon--folder-music:before {
+    content:"\e9c4"
+}
+
+.san-icon--folder-picture:before {
+    content:"\e9c5"
+}
+
+.san-icon--folder-film:before {
+    content:"\e9c6"
+}
+
+.san-icon--scissors:before {
+    content:"\e9c7"
+}
+
+.san-icon--paste:before {
+    content:"\e9c8"
+}
+
+.san-icon--clipboard-empty:before {
+    content:"\e9c9"
+}
+
+.san-icon--clipboard-pencil:before {
+    content:"\e9ca"
+}
+
+.san-icon--clipboard-text:before {
+    content:"\e9cb"
+}
+
+.san-icon--clipboard-check:before {
+    content:"\e9cc"
+}
+
+.san-icon--clipboard-down:before {
+    content:"\e9cd"
+}
+
+.san-icon--clipboard-left:before {
+    content:"\e9ce"
+}
+
+.san-icon--clipboard-alert:before {
+    content:"\e9cf"
+}
+
+.san-icon--clipboard-user:before {
+    content:"\e9d0"
+}
+
+.san-icon--register:before {
+    content:"\e9d1"
+}
+
+.san-icon--enter:before {
+    content:"\e9d2"
+}
+
+.san-icon--exit:before {
+    content:"\e9d3"
+}
+
+.san-icon--papers:before {
+    content:"\e9d4"
+}
+
+.san-icon--news:before {
+    content:"\e9d5"
+}
+
+.san-icon--reading:before {
+    content:"\e9d6"
+}
+
+.san-icon--typewriter:before {
+    content:"\e9d7"
+}
+
+.san-icon--document:before {
+    content:"\e9d8"
+}
+
+.san-icon--document2:before {
+    content:"\e9d9"
+}
+
+.san-icon--graduation-hat:before {
+    content:"\e9da"
+}
+
+.san-icon--license:before {
+    content:"\e9db"
+}
+
+.san-icon--license2:before {
+    content:"\e9dc"
+}
+
+.san-icon--medal-empty:before {
+    content:"\e9dd"
+}
+
+.san-icon--medal-first:before {
+    content:"\e9de"
+}
+
+.san-icon--medal-second:before {
+    content:"\e9df"
+}
+
+.san-icon--medal-third:before {
+    content:"\e9e0"
+}
+
+.san-icon--podium:before {
+    content:"\e9e1"
+}
+
+.san-icon--trophy:before {
+    content:"\e9e2"
+}
+
+.san-icon--trophy2:before {
+    content:"\e9e3"
+}
+
+.san-icon--music-note:before {
+    content:"\e9e4"
+}
+
+.san-icon--music-note2:before {
+    content:"\e9e5"
+}
+
+.san-icon--music-note3:before {
+    content:"\e9e6"
+}
+
+.san-icon--playlist:before {
+    content:"\e9e7"
+}
+
+.san-icon--playlist-add:before {
+    content:"\e9e8"
+}
+
+.san-icon--guitar:before {
+    content:"\e9e9"
+}
+
+.san-icon--trumpet:before {
+    content:"\e9ea"
+}
+
+.san-icon--album:before {
+    content:"\e9eb"
+}
+
+.san-icon--shuffle:before {
+    content:"\e9ec"
+}
+
+.san-icon--repeat-one:before {
+    content:"\e9ed"
+}
+
+.san-icon--repeat:before {
+    content:"\e9ee"
+}
+
+.san-icon--headphones:before {
+    content:"\e9ef"
+}
+
+.san-icon--headset:before {
+    content:"\e9f0"
+}
+
+.san-icon--loudspeaker:before {
+    content:"\e9f1"
+}
+
+.san-icon--equalizer:before {
+    content:"\e9f2"
+}
+
+.san-icon--theater:before {
+    content:"\e9f3"
+}
+
+.san-icon--3d-glasses:before {
+    content:"\e9f4"
+}
+
+.san-icon--ticket:before {
+    content:"\e9f5"
+}
+
+.san-icon--presentation:before {
+    content:"\e9f6"
+}
+
+.san-icon--play:before {
+    content:"\e9f7"
+}
+
+.san-icon--film-play:before {
+    content:"\e9f8"
+}
+
+.san-icon--clapboard-play:before {
+    content:"\e9f9"
+}
+
+.san-icon--media:before {
+    content:"\e9fa"
+}
+
+.san-icon--film:before {
+    content:"\e9fb"
+}
+
+.san-icon--film2:before {
+    content:"\e9fc"
+}
+
+.san-icon--surveillance:before {
+    content:"\e9fd"
+}
+
+.san-icon--surveillance2:before {
+    content:"\e9fe"
+}
+
+.san-icon--camera:before {
+    content:"\e9ff"
+}
+
+.san-icon--camera-crossed:before {
+    content:"\ea00"
+}
+
+.san-icon--camera-play:before {
+    content:"\ea01"
+}
+
+.san-icon--time-lapse:before {
+    content:"\ea02"
+}
+
+.san-icon--record:before {
+    content:"\ea03"
+}
+
+.san-icon--camera2:before {
+    content:"\ea04"
+}
+
+.san-icon--camera-flip:before {
+    content:"\ea05"
+}
+
+.san-icon--panorama:before {
+    content:"\ea06"
+}
+
+.san-icon--time-lapse2:before {
+    content:"\ea07"
+}
+
+.san-icon--shutter:before {
+    content:"\ea08"
+}
+
+.san-icon--shutter2:before {
+    content:"\ea09"
+}
+
+.san-icon--face-detection:before {
+    content:"\ea0a"
+}
+
+.san-icon--flare:before {
+    content:"\ea0b"
+}
+
+.san-icon--convex:before {
+    content:"\ea0c"
+}
+
+.san-icon--concave:before {
+    content:"\ea0d"
+}
+
+.san-icon--picture:before {
+    content:"\ea0e"
+}
+
+.san-icon--picture2:before {
+    content:"\ea0f"
+}
+
+.san-icon--picture3:before {
+    content:"\ea10"
+}
+
+.san-icon--pictures:before {
+    content:"\ea11"
+}
+
+.san-icon--book:before {
+    content:"\ea12"
+}
+
+.san-icon--audio-book:before {
+    content:"\ea13"
+}
+
+.san-icon--book2:before {
+    content:"\ea14"
+}
+
+.san-icon--bookmark:before {
+    content:"\ea15"
+}
+
+.san-icon--bookmark2:before {
+    content:"\ea16"
+}
+
+.san-icon--label:before {
+    content:"\ea17"
+}
+
+.san-icon--library:before {
+    content:"\ea18"
+}
+
+.san-icon--library2:before {
+    content:"\ea19"
+}
+
+.san-icon--contacts:before {
+    content:"\ea1a"
+}
+
+.san-icon--profile:before {
+    content:"\ea1b"
+}
+
+.san-icon--portrait:before {
+    content:"\ea1c"
+}
+
+.san-icon--portrait2:before {
+    content:"\ea1d"
+}
+
+.san-icon--user:before {
+    content:"\ea1e"
+}
+
+.san-icon--user-plus:before {
+    content:"\ea1f"
+}
+
+.san-icon--user-minus:before {
+    content:"\ea20"
+}
+
+.san-icon--user-lock:before {
+    content:"\ea21"
+}
+
+.san-icon--users:before {
+    content:"\ea22"
+}
+
+.san-icon--users2:before {
+    content:"\ea23"
+}
+
+.san-icon--users-plus:before {
+    content:"\ea24"
+}
+
+.san-icon--users-minus:before {
+    content:"\ea25"
+}
+
+.san-icon--group-work:before {
+    content:"\ea26"
+}
+
+.san-icon--woman:before {
+    content:"\ea27"
+}
+
+.san-icon--man:before {
+    content:"\ea28"
+}
+
+.san-icon--baby:before {
+    content:"\ea29"
+}
+
+.san-icon--baby2:before {
+    content:"\ea2a"
+}
+
+.san-icon--baby3:before {
+    content:"\ea2b"
+}
+
+.san-icon--baby-bottle:before {
+    content:"\ea2c"
+}
+
+.san-icon--walk:before {
+    content:"\ea2d"
+}
+
+.san-icon--hand-waving:before {
+    content:"\ea2e"
+}
+
+.san-icon--jump:before {
+    content:"\ea2f"
+}
+
+.san-icon--run:before {
+    content:"\ea30"
+}
+
+.san-icon--woman2:before {
+    content:"\ea31"
+}
+
+.san-icon--man2:before {
+    content:"\ea32"
+}
+
+.san-icon--man-woman:before {
+    content:"\ea33"
+}
+
+.san-icon--height:before {
+    content:"\ea34"
+}
+
+.san-icon--weight:before {
+    content:"\ea35"
+}
+
+.san-icon--scale:before {
+    content:"\ea36"
+}
+
+.san-icon--button:before {
+    content:"\ea37"
+}
+
+.san-icon--bow-tie:before {
+    content:"\ea38"
+}
+
+.san-icon--tie:before {
+    content:"\ea39"
+}
+
+.san-icon--socks:before {
+    content:"\ea3a"
+}
+
+.san-icon--shoe:before {
+    content:"\ea3b"
+}
+
+.san-icon--shoes:before {
+    content:"\ea3c"
+}
+
+.san-icon--hat:before {
+    content:"\ea3d"
+}
+
+.san-icon--pants:before {
+    content:"\ea3e"
+}
+
+.san-icon--shorts:before {
+    content:"\ea3f"
+}
+
+.san-icon--flip-flops:before {
+    content:"\ea40"
+}
+
+.san-icon--shirt:before {
+    content:"\ea41"
+}
+
+.san-icon--hanger:before {
+    content:"\ea42"
+}
+
+.san-icon--laundry:before {
+    content:"\ea43"
+}
+
+.san-icon--store:before {
+    content:"\ea44"
+}
+
+.san-icon--haircut:before {
+    content:"\ea45"
+}
+
+.san-icon--store-24:before {
+    content:"\ea46"
+}
+
+.san-icon--barcode:before {
+    content:"\ea47"
+}
+
+.san-icon--barcode2:before {
+    content:"\ea48"
+}
+
+.san-icon--barcode3:before {
+    content:"\ea49"
+}
+
+.san-icon--cashier:before {
+    content:"\ea4a"
+}
+
+.san-icon--bag:before {
+    content:"\ea4b"
+}
+
+.san-icon--bag2:before {
+    content:"\ea4c"
+}
+
+.san-icon--cart:before {
+    content:"\ea4d"
+}
+
+.san-icon--cart-empty:before {
+    content:"\ea4e"
+}
+
+.san-icon--cart-full:before {
+    content:"\ea4f"
+}
+
+.san-icon--cart-plus:before {
+    content:"\ea50"
+}
+
+.san-icon--cart-plus2:before {
+    content:"\ea51"
+}
+
+.san-icon--cart-add:before {
+    content:"\ea52"
+}
+
+.san-icon--cart-remove:before {
+    content:"\ea53"
+}
+
+.san-icon--cart-exchange:before {
+    content:"\ea54"
+}
+
+.san-icon--tag:before {
+    content:"\ea55"
+}
+
+.san-icon--tags:before {
+    content:"\ea56"
+}
+
+.san-icon--receipt:before {
+    content:"\ea57"
+}
+
+.san-icon--wallet:before {
+    content:"\ea58"
+}
+
+.san-icon--credit-card:before {
+    content:"\ea59"
+}
+
+.san-icon--cash-dollar:before {
+    content:"\ea5a"
+}
+
+.san-icon--cash-euro:before {
+    content:"\ea5b"
+}
+
+.san-icon--cash-pound:before {
+    content:"\ea5c"
+}
+
+.san-icon--cash-yen:before {
+    content:"\ea5d"
+}
+
+.san-icon--bag-dollar:before {
+    content:"\ea5e"
+}
+
+.san-icon--bag-euro:before {
+    content:"\ea5f"
+}
+
+.san-icon--bag-pound:before {
+    content:"\ea60"
+}
+
+.san-icon--bag-yen:before {
+    content:"\ea61"
+}
+
+.san-icon--coin-dollar:before {
+    content:"\ea62"
+}
+
+.san-icon--coin-euro:before {
+    content:"\ea63"
+}
+
+.san-icon--coin-pound:before {
+    content:"\ea64"
+}
+
+.san-icon--coin-yen:before {
+    content:"\ea65"
+}
+
+.san-icon--calculator:before {
+    content:"\ea66"
+}
+
+.san-icon--calculator2:before {
+    content:"\ea67"
+}
+
+.san-icon--abacus:before {
+    content:"\ea68"
+}
+
+.san-icon--vault:before {
+    content:"\ea69"
+}
+
+.san-icon--telephone:before {
+    content:"\ea6a"
+}
+
+.san-icon--phone-lock:before {
+    content:"\ea6b"
+}
+
+.san-icon--phone-wave:before {
+    content:"\ea6c"
+}
+
+.san-icon--phone-pause:before {
+    content:"\ea6d"
+}
+
+.san-icon--phone-outgoing:before {
+    content:"\ea6e"
+}
+
+.san-icon--phone-incoming:before {
+    content:"\ea6f"
+}
+
+.san-icon--phone-in-out:before {
+    content:"\ea70"
+}
+
+.san-icon--phone-error:before {
+    content:"\ea71"
+}
+
+.san-icon--phone-sip:before {
+    content:"\ea72"
+}
+
+.san-icon--phone-plus:before {
+    content:"\ea73"
+}
+
+.san-icon--phone-minus:before {
+    content:"\ea74"
+}
+
+.san-icon--voicemail:before {
+    content:"\ea75"
+}
+
+.san-icon--dial:before {
+    content:"\ea76"
+}
+
+.san-icon--telephone2:before {
+    content:"\ea77"
+}
+
+.san-icon--pushpin:before {
+    content:"\ea78"
+}
+
+.san-icon--pushpin2:before {
+    content:"\ea79"
+}
+
+.san-icon--map-marker:before {
+    content:"\ea7a"
+}
+
+.san-icon--map-marker-user:before {
+    content:"\ea7b"
+}
+
+.san-icon--map-marker-down:before {
+    content:"\ea7c"
+}
+
+.san-icon--map-marker-check:before {
+    content:"\ea7d"
+}
+
+.san-icon--map-marker-crossed:before {
+    content:"\ea7e"
+}
+
+.san-icon--radar:before {
+    content:"\ea7f"
+}
+
+.san-icon--compass2:before {
+    content:"\ea80"
+}
+
+.san-icon--map:before {
+    content:"\ea81"
+}
+
+.san-icon--map2:before {
+    content:"\ea82"
+}
+
+.san-icon--location:before {
+    content:"\ea83"
+}
+
+.san-icon--road-sign:before {
+    content:"\ea84"
+}
+
+.san-icon--calendar-empty:before {
+    content:"\ea85"
+}
+
+.san-icon--calendar-check:before {
+    content:"\ea86"
+}
+
+.san-icon--calendar-cross:before {
+    content:"\ea87"
+}
+
+.san-icon--calendar-31:before {
+    content:"\ea88"
+}
+
+.san-icon--calendar-full:before {
+    content:"\ea89"
+}
+
+.san-icon--calendar-insert:before {
+    content:"\ea8a"
+}
+
+.san-icon--calendar-text:before {
+    content:"\ea8b"
+}
+
+.san-icon--calendar-user:before {
+    content:"\ea8c"
+}
+
+.san-icon--mouse:before {
+    content:"\ea8d"
+}
+
+.san-icon--mouse-left:before {
+    content:"\ea8e"
+}
+
+.san-icon--mouse-right:before {
+    content:"\ea8f"
+}
+
+.san-icon--mouse-both:before {
+    content:"\ea90"
+}
+
+.san-icon--keyboard:before {
+    content:"\ea91"
+}
+
+.san-icon--keyboard-up:before {
+    content:"\ea92"
+}
+
+.san-icon--keyboard-down:before {
+    content:"\ea93"
+}
+
+.san-icon--delete:before {
+    content:"\ea94"
+}
+
+.san-icon--spell-check:before {
+    content:"\ea95"
+}
+
+.san-icon--escape:before {
+    content:"\ea96"
+}
+
+.san-icon--enter2:before {
+    content:"\ea97"
+}
+
+.san-icon--screen:before {
+    content:"\ea98"
+}
+
+.san-icon--aspect-ratio:before {
+    content:"\ea99"
+}
+
+.san-icon--signal:before {
+    content:"\ea9a"
+}
+
+.san-icon--signal-lock:before {
+    content:"\ea9b"
+}
+
+.san-icon--signal-80:before {
+    content:"\ea9c"
+}
+
+.san-icon--signal-60:before {
+    content:"\ea9d"
+}
+
+.san-icon--signal-40:before {
+    content:"\ea9e"
+}
+
+.san-icon--signal-20:before {
+    content:"\ea9f"
+}
+
+.san-icon--signal-0:before {
+    content:"\eaa0"
+}
+
+.san-icon--signal-blocked:before {
+    content:"\eaa1"
+}
+
+.san-icon--sim:before {
+    content:"\eaa2"
+}
+
+.san-icon--flash-memory:before {
+    content:"\eaa3"
+}
+
+.san-icon--usb-drive:before {
+    content:"\eaa4"
+}
+
+.san-icon--phone:before {
+    content:"\eaa5"
+}
+
+.san-icon--smartphone:before {
+    content:"\eaa6"
+}
+
+.san-icon--smartphone-notification:before {
+    content:"\eaa7"
+}
+
+.san-icon--smartphone-vibration:before {
+    content:"\eaa8"
+}
+
+.san-icon--smartphone-embed:before {
+    content:"\eaa9"
+}
+
+.san-icon--smartphone-waves:before {
+    content:"\eaaa"
+}
+
+.san-icon--tablet:before {
+    content:"\eaab"
+}
+
+.san-icon--tablet2:before {
+    content:"\eaac"
+}
+
+.san-icon--laptop:before {
+    content:"\eaad"
+}
+
+.san-icon--laptop-phone:before {
+    content:"\eaae"
+}
+
+.san-icon--desktop:before {
+    content:"\eaaf"
+}
+
+.san-icon--launch:before {
+    content:"\eab0"
+}
+
+.san-icon--new-tab:before {
+    content:"\eab1"
+}
+
+.san-icon--window:before {
+    content:"\eab2"
+}
+
+.san-icon--cable:before {
+    content:"\eab3"
+}
+
+.san-icon--cable2:before {
+    content:"\eab4"
+}
+
+.san-icon--tv:before {
+    content:"\eab5"
+}
+
+.san-icon--radio:before {
+    content:"\eab6"
+}
+
+.san-icon--remote-control:before {
+    content:"\eab7"
+}
+
+.san-icon--power-switch:before {
+    content:"\eab8"
+}
+
+.san-icon--power:before {
+    content:"\eab9"
+}
+
+.san-icon--power-crossed:before {
+    content:"\eaba"
+}
+
+.san-icon--flash-auto:before {
+    content:"\eabb"
+}
+
+.san-icon--lamp:before {
+    content:"\eabc"
+}
+
+.san-icon--flashlight:before {
+    content:"\eabd"
+}
+
+.san-icon--lampshade:before {
+    content:"\eabe"
+}
+
+.san-icon--cord:before {
+    content:"\eabf"
+}
+
+.san-icon--outlet:before {
+    content:"\eac0"
+}
+
+.san-icon--battery-power:before {
+    content:"\eac1"
+}
+
+.san-icon--battery-empty:before {
+    content:"\eac2"
+}
+
+.san-icon--battery-alert:before {
+    content:"\eac3"
+}
+
+.san-icon--battery-error:before {
+    content:"\eac4"
+}
+
+.san-icon--battery-low1:before {
+    content:"\eac5"
+}
+
+.san-icon--battery-low2:before {
+    content:"\eac6"
+}
+
+.san-icon--battery-low3:before {
+    content:"\eac7"
+}
+
+.san-icon--battery-mid1:before {
+    content:"\eac8"
+}
+
+.san-icon--battery-mid2:before {
+    content:"\eac9"
+}
+
+.san-icon--battery-mid3:before {
+    content:"\eaca"
+}
+
+.san-icon--battery-full:before {
+    content:"\eacb"
+}
+
+.san-icon--battery-charging:before {
+    content:"\eacc"
+}
+
+.san-icon--battery-charging2:before {
+    content:"\eacd"
+}
+
+.san-icon--battery-charging3:before {
+    content:"\eace"
+}
+
+.san-icon--battery-charging4:before {
+    content:"\eacf"
+}
+
+.san-icon--battery-charging5:before {
+    content:"\ead0"
+}
+
+.san-icon--battery-charging6:before {
+    content:"\ead1"
+}
+
+.san-icon--battery-charging7:before {
+    content:"\ead2"
+}
+
+.san-icon--chip:before {
+    content:"\ead3"
+}
+
+.san-icon--chip-x64:before {
+    content:"\ead4"
+}
+
+.san-icon--chip-x86:before {
+    content:"\ead5"
+}
+
+.san-icon--bubble:before {
+    content:"\ead6"
+}
+
+.san-icon--bubbles:before {
+    content:"\ead7"
+}
+
+.san-icon--bubble-dots:before {
+    content:"\ead8"
+}
+
+.san-icon--bubble-alert:before {
+    content:"\ead9"
+}
+
+.san-icon--bubble-question:before {
+    content:"\eada"
+}
+
+.san-icon--bubble-text:before {
+    content:"\eadb"
+}
+
+.san-icon--bubble-pencil:before {
+    content:"\eadc"
+}
+
+.san-icon--bubble-picture:before {
+    content:"\eadd"
+}
+
+.san-icon--bubble-video:before {
+    content:"\eade"
+}
+
+.san-icon--bubble-user:before {
+    content:"\eadf"
+}
+
+.san-icon--bubble-quote:before {
+    content:"\eae0"
+}
+
+.san-icon--bubble-heart:before {
+    content:"\eae1"
+}
+
+.san-icon--bubble-emoticon:before {
+    content:"\eae2"
+}
+
+.san-icon--bubble-attachment:before {
+    content:"\eae3"
+}
+
+.san-icon--phone-bubble:before {
+    content:"\eae4"
+}
+
+.san-icon--quote-open:before {
+    content:"\eae5"
+}
+
+.san-icon--quote-close:before {
+    content:"\eae6"
+}
+
+.san-icon--dna:before {
+    content:"\eae7"
+}
+
+.san-icon--heart-pulse:before {
+    content:"\eae8"
+}
+
+.san-icon--pulse:before {
+    content:"\eae9"
+}
+
+.san-icon--syringe:before {
+    content:"\eaea"
+}
+
+.san-icon--pills:before {
+    content:"\eaeb"
+}
+
+.san-icon--first-aid:before {
+    content:"\eaec"
+}
+
+.san-icon--lifebuoy:before {
+    content:"\eaed"
+}
+
+.san-icon--bandage:before {
+    content:"\eaee"
+}
+
+.san-icon--bandages:before {
+    content:"\eaef"
+}
+
+.san-icon--thermometer:before {
+    content:"\eaf0"
+}
+
+.san-icon--microscope:before {
+    content:"\eaf1"
+}
+
+.san-icon--brain:before {
+    content:"\eaf2"
+}
+
+.san-icon--beaker:before {
+    content:"\eaf3"
+}
+
+.san-icon--skull:before {
+    content:"\eaf4"
+}
+
+.san-icon--bone:before {
+    content:"\eaf5"
+}
+
+.san-icon--construction:before {
+    content:"\eaf6"
+}
+
+.san-icon--construction-cone:before {
+    content:"\eaf7"
+}
+
+.san-icon--pie-chart:before {
+    content:"\eaf8"
+}
+
+.san-icon--pie-chart2:before {
+    content:"\eaf9"
+}
+
+.san-icon--graph:before {
+    content:"\eafa"
+}
+
+.san-icon--chart:before {
+    content:"\eafb"
+}
+
+.san-icon--chart-bars:before {
+    content:"\eafc"
+}
+
+.san-icon--chart-settings:before {
+    content:"\eafd"
+}
+
+.san-icon--cake:before {
+    content:"\eafe"
+}
+
+.san-icon--gift:before {
+    content:"\eaff"
+}
+
+.san-icon--balloon:before {
+    content:"\eb00"
+}
+
+.san-icon--rank:before {
+    content:"\eb01"
+}
+
+.san-icon--rank2:before {
+    content:"\eb02"
+}
+
+.san-icon--rank3:before {
+    content:"\eb03"
+}
+
+.san-icon--crown:before {
+    content:"\eb04"
+}
+
+.san-icon--lotus:before {
+    content:"\eb05"
+}
+
+.san-icon--diamond:before {
+    content:"\eb06"
+}
+
+.san-icon--diamond2:before {
+    content:"\eb07"
+}
+
+.san-icon--diamond3:before {
+    content:"\eb08"
+}
+
+.san-icon--diamond4:before {
+    content:"\eb09"
+}
+
+.san-icon--linearicons:before {
+    content:"\eb0a"
+}
+
+.san-icon--teacup:before {
+    content:"\eb0b"
+}
+
+.san-icon--teapot:before {
+    content:"\eb0c"
+}
+
+.san-icon--glass:before {
+    content:"\eb0d"
+}
+
+.san-icon--bottle2:before {
+    content:"\eb0e"
+}
+
+.san-icon--glass-cocktail:before {
+    content:"\eb0f"
+}
+
+.san-icon--glass2:before {
+    content:"\eb10"
+}
+
+.san-icon--dinner:before {
+    content:"\eb11"
+}
+
+.san-icon--dinner2:before {
+    content:"\eb12"
+}
+
+.san-icon--chef:before {
+    content:"\eb13"
+}
+
+.san-icon--scale2:before {
+    content:"\eb14"
+}
+
+.san-icon--egg:before {
+    content:"\eb15"
+}
+
+.san-icon--egg2:before {
+    content:"\eb16"
+}
+
+.san-icon--eggs:before {
+    content:"\eb17"
+}
+
+.san-icon--platter:before {
+    content:"\eb18"
+}
+
+.san-icon--steak:before {
+    content:"\eb19"
+}
+
+.san-icon--hamburger:before {
+    content:"\eb1a"
+}
+
+.san-icon--hotdog:before {
+    content:"\eb1b"
+}
+
+.san-icon--pizza:before {
+    content:"\eb1c"
+}
+
+.san-icon--sausage:before {
+    content:"\eb1d"
+}
+
+.san-icon--chicken:before {
+    content:"\eb1e"
+}
+
+.san-icon--fish:before {
+    content:"\eb1f"
+}
+
+.san-icon--carrot:before {
+    content:"\eb20"
+}
+
+.san-icon--cheese:before {
+    content:"\eb21"
+}
+
+.san-icon--bread:before {
+    content:"\eb22"
+}
+
+.san-icon--ice-cream:before {
+    content:"\eb23"
+}
+
+.san-icon--ice-cream2:before {
+    content:"\eb24"
+}
+
+.san-icon--candy:before {
+    content:"\eb25"
+}
+
+.san-icon--lollipop:before {
+    content:"\eb26"
+}
+
+.san-icon--coffee-bean:before {
+    content:"\eb27"
+}
+
+.san-icon--coffee-cup:before {
+    content:"\eb28"
+}
+
+.san-icon--cherry:before {
+    content:"\eb29"
+}
+
+.san-icon--grapes:before {
+    content:"\eb2a"
+}
+
+.san-icon--citrus:before {
+    content:"\eb2b"
+}
+
+.san-icon--apple:before {
+    content:"\eb2c"
+}
+
+.san-icon--leaf:before {
+    content:"\eb2d"
+}
+
+.san-icon--landscape:before {
+    content:"\eb2e"
+}
+
+.san-icon--pine-tree:before {
+    content:"\eb2f"
+}
+
+.san-icon--tree:before {
+    content:"\eb30"
+}
+
+.san-icon--cactus:before {
+    content:"\eb31"
+}
+
+.san-icon--paw:before {
+    content:"\eb32"
+}
+
+.san-icon--footprint:before {
+    content:"\eb33"
+}
+
+.san-icon--speed-slow:before {
+    content:"\eb34"
+}
+
+.san-icon--speed-medium:before {
+    content:"\eb35"
+}
+
+.san-icon--speed-fast:before {
+    content:"\eb36"
+}
+
+.san-icon--rocket:before {
+    content:"\eb37"
+}
+
+.san-icon--hammer2:before {
+    content:"\eb38"
+}
+
+.san-icon--balance:before {
+    content:"\eb39"
+}
+
+.san-icon--briefcase:before {
+    content:"\eb3a"
+}
+
+.san-icon--luggage-weight:before {
+    content:"\eb3b"
+}
+
+.san-icon--dolly:before {
+    content:"\eb3c"
+}
+
+.san-icon--plane:before {
+    content:"\eb3d"
+}
+
+.san-icon--plane-crossed:before {
+    content:"\eb3e"
+}
+
+.san-icon--helicopter:before {
+    content:"\eb3f"
+}
+
+.san-icon--traffic-lights:before {
+    content:"\eb40"
+}
+
+.san-icon--siren:before {
+    content:"\eb41"
+}
+
+.san-icon--road:before {
+    content:"\eb42"
+}
+
+.san-icon--engine:before {
+    content:"\eb43"
+}
+
+.san-icon--oil-pressure:before {
+    content:"\eb44"
+}
+
+.san-icon--coolant-temperature:before {
+    content:"\eb45"
+}
+
+.san-icon--car-battery:before {
+    content:"\eb46"
+}
+
+.san-icon--gas:before {
+    content:"\eb47"
+}
+
+.san-icon--gallon:before {
+    content:"\eb48"
+}
+
+.san-icon--transmission:before {
+    content:"\eb49"
+}
+
+.san-icon--car:before {
+    content:"\eb4a"
+}
+
+.san-icon--car-wash:before {
+    content:"\eb4b"
+}
+
+.san-icon--car-wash2:before {
+    content:"\eb4c"
+}
+
+.san-icon--bus:before {
+    content:"\eb4d"
+}
+
+.san-icon--bus2:before {
+    content:"\eb4e"
+}
+
+.san-icon--car2:before {
+    content:"\eb4f"
+}
+
+.san-icon--parking:before {
+    content:"\eb50"
+}
+
+.san-icon--car-lock:before {
+    content:"\eb51"
+}
+
+.san-icon--taxi:before {
+    content:"\eb52"
+}
+
+.san-icon--car-siren:before {
+    content:"\eb53"
+}
+
+.san-icon--car-wash3:before {
+    content:"\eb54"
+}
+
+.san-icon--car-wash4:before {
+    content:"\eb55"
+}
+
+.san-icon--ambulance:before {
+    content:"\eb56"
+}
+
+.san-icon--truck:before {
+    content:"\eb57"
+}
+
+.san-icon--trailer:before {
+    content:"\eb58"
+}
+
+.san-icon--scale-truck:before {
+    content:"\eb59"
+}
+
+.san-icon--train:before {
+    content:"\eb5a"
+}
+
+.san-icon--ship:before {
+    content:"\eb5b"
+}
+
+.san-icon--ship2:before {
+    content:"\eb5c"
+}
+
+.san-icon--anchor:before {
+    content:"\eb5d"
+}
+
+.san-icon--boat:before {
+    content:"\eb5e"
+}
+
+.san-icon--bicycle:before {
+    content:"\eb5f"
+}
+
+.san-icon--bicycle2:before {
+    content:"\eb60"
+}
+
+.san-icon--dumbbell:before {
+    content:"\eb61"
+}
+
+.san-icon--bench-press:before {
+    content:"\eb62"
+}
+
+.san-icon--swim:before {
+    content:"\eb63"
+}
+
+.san-icon--football:before {
+    content:"\eb64"
+}
+
+.san-icon--baseball-bat:before {
+    content:"\eb65"
+}
+
+.san-icon--baseball:before {
+    content:"\eb66"
+}
+
+.san-icon--tennis:before {
+    content:"\eb67"
+}
+
+.san-icon--tennis2:before {
+    content:"\eb68"
+}
+
+.san-icon--ping-pong:before {
+    content:"\eb69"
+}
+
+.san-icon--hockey:before {
+    content:"\eb6a"
+}
+
+.san-icon--8ball:before {
+    content:"\eb6b"
+}
+
+.san-icon--bowling:before {
+    content:"\eb6c"
+}
+
+.san-icon--bowling-pins:before {
+    content:"\eb6d"
+}
+
+.san-icon--golf:before {
+    content:"\eb6e"
+}
+
+.san-icon--golf2:before {
+    content:"\eb6f"
+}
+
+.san-icon--archery:before {
+    content:"\eb70"
+}
+
+.san-icon--slingshot:before {
+    content:"\eb71"
+}
+
+.san-icon--soccer:before {
+    content:"\eb72"
+}
+
+.san-icon--basketball:before {
+    content:"\eb73"
+}
+
+.san-icon--cube:before {
+    content:"\eb74"
+}
+
+.san-icon--3d-rotate:before {
+    content:"\eb75"
+}
+
+.san-icon--puzzle:before {
+    content:"\eb76"
+}
+
+.san-icon--glasses:before {
+    content:"\eb77"
+}
+
+.san-icon--glasses2:before {
+    content:"\eb78"
+}
+
+.san-icon--accessibility:before {
+    content:"\eb79"
+}
+
+.san-icon--wheelchair:before {
+    content:"\eb7a"
+}
+
+.san-icon--wall:before {
+    content:"\eb7b"
+}
+
+.san-icon--fence:before {
+    content:"\eb7c"
+}
+
+.san-icon--wall2:before {
+    content:"\eb7d"
+}
+
+.san-icon--icons:before {
+    content:"\eb7e"
+}
+
+.san-icon--resize-handle:before {
+    content:"\eb7f"
+}
+
+.san-icon--icons2:before {
+    content:"\eb80"
+}
+
+.san-icon--select:before {
+    content:"\eb81"
+}
+
+.san-icon--select2:before {
+    content:"\eb82"
+}
+
+.san-icon--site-map:before {
+    content:"\eb83"
+}
+
+.san-icon--earth:before {
+    content:"\eb84"
+}
+
+.san-icon--earth-lock:before {
+    content:"\eb85"
+}
+
+.san-icon--network:before {
+    content:"\eb86"
+}
+
+.san-icon--network-lock:before {
+    content:"\eb87"
+}
+
+.san-icon--planet:before {
+    content:"\eb88"
+}
+
+.san-icon--happy:before {
+    content:"\eb89"
+}
+
+.san-icon--smile:before {
+    content:"\eb8a"
+}
+
+.san-icon--grin:before {
+    content:"\eb8b"
+}
+
+.san-icon--tongue:before {
+    content:"\eb8c"
+}
+
+.san-icon--sad:before {
+    content:"\eb8d"
+}
+
+.san-icon--wink:before {
+    content:"\eb8e"
+}
+
+.san-icon--dream:before {
+    content:"\eb8f"
+}
+
+.san-icon--shocked:before {
+    content:"\eb90"
+}
+
+.san-icon--shocked2:before {
+    content:"\eb91"
+}
+
+.san-icon--tongue2:before {
+    content:"\eb92"
+}
+
+.san-icon--neutral:before {
+    content:"\eb93"
+}
+
+.san-icon--happy-grin:before {
+    content:"\eb94"
+}
+
+.san-icon--cool:before {
+    content:"\eb95"
+}
+
+.san-icon--mad:before {
+    content:"\eb96"
+}
+
+.san-icon--grin-evil:before {
+    content:"\eb97"
+}
+
+.san-icon--evil:before {
+    content:"\eb98"
+}
+
+.san-icon--wow:before {
+    content:"\eb99"
+}
+
+.san-icon--annoyed:before {
+    content:"\eb9a"
+}
+
+.san-icon--wondering:before {
+    content:"\eb9b"
+}
+
+.san-icon--confused:before {
+    content:"\eb9c"
+}
+
+.san-icon--zipped:before {
+    content:"\eb9d"
+}
+
+.san-icon--grumpy:before {
+    content:"\eb9e"
+}
+
+.san-icon--mustache:before {
+    content:"\eb9f"
+}
+
+.san-icon--tombstone-hipster:before {
+    content:"\eba0"
+}
+
+.san-icon--tombstone:before {
+    content:"\eba1"
+}
+
+.san-icon--ghost:before {
+    content:"\eba2"
+}
+
+.san-icon--ghost-hipster:before {
+    content:"\eba3"
+}
+
+.san-icon--halloween:before {
+    content:"\eba4"
+}
+
+.san-icon--christmas:before {
+    content:"\eba5"
+}
+
+.san-icon--easter-egg:before {
+    content:"\eba6"
+}
+
+.san-icon--mustache2:before {
+    content:"\eba7"
+}
+
+.san-icon--mustache-glasses:before {
+    content:"\eba8"
+}
+
+.san-icon--pipe:before {
+    content:"\eba9"
+}
+
+.san-icon--alarm:before {
+    content:"\ebaa"
+}
+
+.san-icon--alarm-add:before {
+    content:"\ebab"
+}
+
+.san-icon--alarm-snooze:before {
+    content:"\ebac"
+}
+
+.san-icon--alarm-ringing:before {
+    content:"\ebad"
+}
+
+.san-icon--bullhorn:before {
+    content:"\ebae"
+}
+
+.san-icon--hearing:before {
+    content:"\ebaf"
+}
+
+.san-icon--volume-high:before {
+    content:"\ebb0"
+}
+
+.san-icon--volume-medium:before {
+    content:"\ebb1"
+}
+
+.san-icon--volume-low:before {
+    content:"\ebb2"
+}
+
+.san-icon--volume:before {
+    content:"\ebb3"
+}
+
+.san-icon--mute:before {
+    content:"\ebb4"
+}
+
+.san-icon--lan:before {
+    content:"\ebb5"
+}
+
+.san-icon--lan2:before {
+    content:"\ebb6"
+}
+
+.san-icon--wifi:before {
+    content:"\ebb7"
+}
+
+.san-icon--wifi-lock:before {
+    content:"\ebb8"
+}
+
+.san-icon--wifi-blocked:before {
+    content:"\ebb9"
+}
+
+.san-icon--wifi-mid:before {
+    content:"\ebba"
+}
+
+.san-icon--wifi-low:before {
+    content:"\ebbb"
+}
+
+.san-icon--wifi-low2:before {
+    content:"\ebbc"
+}
+
+.san-icon--wifi-alert:before {
+    content:"\ebbd"
+}
+
+.san-icon--wifi-alert-mid:before {
+    content:"\ebbe"
+}
+
+.san-icon--wifi-alert-low:before {
+    content:"\ebbf"
+}
+
+.san-icon--wifi-alert-low2:before {
+    content:"\ebc0"
+}
+
+.san-icon--stream:before {
+    content:"\ebc1"
+}
+
+.san-icon--stream-check:before {
+    content:"\ebc2"
+}
+
+.san-icon--stream-error:before {
+    content:"\ebc3"
+}
+
+.san-icon--stream-alert:before {
+    content:"\ebc4"
+}
+
+.san-icon--communication:before {
+    content:"\ebc5"
+}
+
+.san-icon--communication-crossed:before {
+    content:"\ebc6"
+}
+
+.san-icon--broadcast:before {
+    content:"\ebc7"
+}
+
+.san-icon--antenna:before {
+    content:"\ebc8"
+}
+
+.san-icon--satellite:before {
+    content:"\ebc9"
+}
+
+.san-icon--satellite2:before {
+    content:"\ebca"
+}
+
+.san-icon--mic:before {
+    content:"\ebcb"
+}
+
+.san-icon--mic-mute:before {
+    content:"\ebcc"
+}
+
+.san-icon--mic2:before {
+    content:"\ebcd"
+}
+
+.san-icon--spotlights:before {
+    content:"\ebce"
+}
+
+.san-icon--hourglass:before {
+    content:"\ebcf"
+}
+
+.san-icon--loading:before {
+    content:"\ebd0"
+}
+
+.san-icon--loading2:before {
+    content:"\ebd1"
+}
+
+.san-icon--loading3:before {
+    content:"\ebd2"
+}
+
+.san-icon--refresh:before {
+    content:"\ebd3"
+}
+
+.san-icon--refresh2:before {
+    content:"\ebd4"
+}
+
+.san-icon--undo:before {
+    content:"\ebd5"
+}
+
+.san-icon--redo:before {
+    content:"\ebd6"
+}
+
+.san-icon--jump2:before {
+    content:"\ebd7"
+}
+
+.san-icon--undo2:before {
+    content:"\ebd8"
+}
+
+.san-icon--redo2:before {
+    content:"\ebd9"
+}
+
+.san-icon--sync:before {
+    content:"\ebda"
+}
+
+.san-icon--repeat-one2:before {
+    content:"\ebdb"
+}
+
+.san-icon--sync-crossed:before {
+    content:"\ebdc"
+}
+
+.san-icon--sync2:before {
+    content:"\ebdd"
+}
+
+.san-icon--repeat-one3:before {
+    content:"\ebde"
+}
+
+.san-icon--sync-crossed2:before {
+    content:"\ebdf"
+}
+
+.san-icon--return:before {
+    content:"\ebe0"
+}
+
+.san-icon--return2:before {
+    content:"\ebe1"
+}
+
+.san-icon--refund:before {
+    content:"\ebe2"
+}
+
+.san-icon--history:before {
+    content:"\ebe3"
+}
+
+.san-icon--history2:before {
+    content:"\ebe4"
+}
+
+.san-icon--self-timer:before {
+    content:"\ebe5"
+}
+
+.san-icon--clock:before {
+    content:"\ebe6"
+}
+
+.san-icon--clock2:before {
+    content:"\ebe7"
+}
+
+.san-icon--clock3:before {
+    content:"\ebe8"
+}
+
+.san-icon--watch:before {
+    content:"\ebe9"
+}
+
+.san-icon--alarm2:before {
+    content:"\ebea"
+}
+
+.san-icon--alarm-add2:before {
+    content:"\ebeb"
+}
+
+.san-icon--alarm-remove:before {
+    content:"\ebec"
+}
+
+.san-icon--alarm-check:before {
+    content:"\ebed"
+}
+
+.san-icon--alarm-error:before {
+    content:"\ebee"
+}
+
+.san-icon--timer:before {
+    content:"\ebef"
+}
+
+.san-icon--timer-crossed:before {
+    content:"\ebf0"
+}
+
+.san-icon--timer2:before {
+    content:"\ebf1"
+}
+
+.san-icon--timer-crossed2:before {
+    content:"\ebf2"
+}
+
+.san-icon--download:before {
+    content:"\ebf3"
+}
+
+.san-icon--upload:before {
+    content:"\ebf4"
+}
+
+.san-icon--download2:before {
+    content:"\ebf5"
+}
+
+.san-icon--upload2:before {
+    content:"\ebf6"
+}
+
+.san-icon--enter-up:before {
+    content:"\ebf7"
+}
+
+.san-icon--enter-down:before {
+    content:"\ebf8"
+}
+
+.san-icon--enter-left:before {
+    content:"\ebf9"
+}
+
+.san-icon--enter-right:before {
+    content:"\ebfa"
+}
+
+.san-icon--exit-up:before {
+    content:"\ebfb"
+}
+
+.san-icon--exit-down:before {
+    content:"\ebfc"
+}
+
+.san-icon--exit-left:before {
+    content:"\ebfd"
+}
+
+.san-icon--exit-right:before {
+    content:"\ebfe"
+}
+
+.san-icon--enter-up2:before {
+    content:"\ebff"
+}
+
+.san-icon--enter-down2:before {
+    content:"\ec00"
+}
+
+.san-icon--enter-vertical:before {
+    content:"\ec01"
+}
+
+.san-icon--enter-left2:before {
+    content:"\ec02"
+}
+
+.san-icon--enter-right2:before {
+    content:"\ec03"
+}
+
+.san-icon--enter-horizontal:before {
+    content:"\ec04"
+}
+
+.san-icon--exit-up2:before {
+    content:"\ec05"
+}
+
+.san-icon--exit-down2:before {
+    content:"\ec06"
+}
+
+.san-icon--exit-left2:before {
+    content:"\ec07"
+}
+
+.san-icon--exit-right2:before {
+    content:"\ec08"
+}
+
+.san-icon--cli:before {
+    content:"\ec09"
+}
+
+.san-icon--bug:before {
+    content:"\ec0a"
+}
+
+.san-icon--code:before {
+    content:"\ec0b"
+}
+
+.san-icon--file-code:before {
+    content:"\ec0c"
+}
+
+.san-icon--file-image:before {
+    content:"\ec0d"
+}
+
+.san-icon--file-zip:before {
+    content:"\ec0e"
+}
+
+.san-icon--file-audio:before {
+    content:"\ec0f"
+}
+
+.san-icon--file-video:before {
+    content:"\ec10"
+}
+
+.san-icon--file-preview:before {
+    content:"\ec11"
+}
+
+.san-icon--file-charts:before {
+    content:"\ec12"
+}
+
+.san-icon--file-stats:before {
+    content:"\ec13"
+}
+
+.san-icon--file-spreadsheet:before {
+    content:"\ec14"
+}
+
+.san-icon--link:before {
+    content:"\ec15"
+}
+
+.san-icon--unlink:before {
+    content:"\ec16"
+}
+
+.san-icon--link2:before {
+    content:"\ec17"
+}
+
+.san-icon--unlink2:before {
+    content:"\ec18"
+}
+
+.san-icon--thumbs-up:before {
+    content:"\ec19"
+}
+
+.san-icon--thumbs-down:before {
+    content:"\ec1a"
+}
+
+.san-icon--thumbs-up2:before {
+    content:"\ec1b"
+}
+
+.san-icon--thumbs-down2:before {
+    content:"\ec1c"
+}
+
+.san-icon--thumbs-up3:before {
+    content:"\ec1d"
+}
+
+.san-icon--thumbs-down3:before {
+    content:"\ec1e"
+}
+
+.san-icon--share:before {
+    content:"\ec1f"
+}
+
+.san-icon--share2:before {
+    content:"\ec20"
+}
+
+.san-icon--share3:before {
+    content:"\ec21"
+}
+
+.san-icon--magnifier:before {
+    content:"\ec22"
+}
+
+.san-icon--file-search:before {
+    content:"\ec23"
+}
+
+.san-icon--find-replace:before {
+    content:"\ec24"
+}
+
+.san-icon--zoom-in:before {
+    content:"\ec25"
+}
+
+.san-icon--zoom-out:before {
+    content:"\ec26"
+}
+
+.san-icon--loupe:before {
+    content:"\ec27"
+}
+
+.san-icon--loupe-zoom-in:before {
+    content:"\ec28"
+}
+
+.san-icon--loupe-zoom-out:before {
+    content:"\ec29"
+}
+
+.san-icon--cross:before {
+    content:"\ec2a"
+}
+
+.san-icon--menu:before {
+    content:"\ec2b"
+}
+
+.san-icon--list:before {
+    content:"\ec2c"
+}
+
+.san-icon--list2:before {
+    content:"\ec2d"
+}
+
+.san-icon--list3:before {
+    content:"\ec2e"
+}
+
+.san-icon--menu2:before {
+    content:"\ec2f"
+}
+
+.san-icon--list4:before {
+    content:"\ec30"
+}
+
+.san-icon--menu3:before {
+    content:"\ec31"
+}
+
+.san-icon--exclamation:before {
+    content:"\ec32"
+}
+
+.san-icon--question:before {
+    content:"\ec33"
+}
+
+.san-icon--check:before {
+    content:"\ec34"
+}
+
+.san-icon--cross2:before {
+    content:"\ec35"
+}
+
+.san-icon--plus:before {
+    content:"\ec36"
+}
+
+.san-icon--minus:before {
+    content:"\ec37"
+}
+
+.san-icon--percent:before {
+    content:"\ec38"
+}
+
+.san-icon--chevron-up:before {
+    content:"\ec39"
+}
+
+.san-icon--chevron-down:before {
+    content:"\ec3a"
+}
+
+.san-icon--chevron-left:before {
+    content:"\ec3b"
+}
+
+.san-icon--chevron-right:before {
+    content:"\ec3c"
+}
+
+.san-icon--chevrons-expand-vertical:before {
+    content:"\ec3d"
+}
+
+.san-icon--chevrons-expand-horizontal:before {
+    content:"\ec3e"
+}
+
+.san-icon--chevrons-contract-vertical:before {
+    content:"\ec3f"
+}
+
+.san-icon--chevrons-contract-horizontal:before {
+    content:"\ec40"
+}
+
+.san-icon--arrow-up:before {
+    content:"\ec41"
+}
+
+.san-icon--arrow-down:before {
+    content:"\ec42"
+}
+
+.san-icon--arrow-left:before {
+    content:"\ec43"
+}
+
+.san-icon--arrow-right:before {
+    content:"\ec44"
+}
+
+.san-icon--arrow-up-right:before {
+    content:"\ec45"
+}
+
+.san-icon--arrows-merge:before {
+    content:"\ec46"
+}
+
+.san-icon--arrows-split:before {
+    content:"\ec47"
+}
+
+.san-icon--arrow-divert:before {
+    content:"\ec48"
+}
+
+.san-icon--arrow-return:before {
+    content:"\ec49"
+}
+
+.san-icon--expand:before {
+    content:"\ec4a"
+}
+
+.san-icon--contract:before {
+    content:"\ec4b"
+}
+
+.san-icon--expand2:before {
+    content:"\ec4c"
+}
+
+.san-icon--contract2:before {
+    content:"\ec4d"
+}
+
+.san-icon--move:before {
+    content:"\ec4e"
+}
+
+.san-icon--tab:before {
+    content:"\ec4f"
+}
+
+.san-icon--arrow-wave:before {
+    content:"\ec50"
+}
+
+.san-icon--expand3:before {
+    content:"\ec51"
+}
+
+.san-icon--expand4:before {
+    content:"\ec52"
+}
+
+.san-icon--contract3:before {
+    content:"\ec53"
+}
+
+.san-icon--notification:before {
+    content:"\ec54"
+}
+
+.san-icon--warning:before {
+    content:"\ec55"
+}
+
+.san-icon--notification-circle:before {
+    content:"\ec56"
+}
+
+.san-icon--question-circle:before {
+    content:"\ec57"
+}
+
+.san-icon--menu-circle:before {
+    content:"\ec58"
+}
+
+.san-icon--check-circle:before {
+    content:"\ec59"
+}
+.san-icon--checkmark-circle:before {
+    content:"\ec59"
+}
+
+.san-icon--cross-circle:before {
+    content:"\ec5a"
+}
+
+.san-icon--plus-circle:before {
+    content:"\ec5b"
+}
+
+.san-icon--circle-minus:before {
+    content:"\ec5c"
+}
+
+.san-icon--percent-circle:before {
+    content:"\ec5d"
+}
+
+.san-icon--arrow-up-circle:before {
+    content:"\ec5e"
+}
+
+.san-icon--arrow-down-circle:before {
+    content:"\ec5f"
+}
+
+.san-icon--arrow-left-circle:before {
+    content:"\ec60"
+}
+
+.san-icon--arrow-right-circle:before {
+    content:"\ec61"
+}
+
+.san-icon--chevron-up-circle:before {
+    content:"\ec62"
+}
+
+.san-icon--chevron-down-circle:before {
+    content:"\ec63"
+}
+
+.san-icon--chevron-left-circle:before {
+    content:"\ec64"
+}
+
+.san-icon--chevron-right-circle:before {
+    content:"\ec65"
+}
+
+.san-icon--backward-circle:before {
+    content:"\ec66"
+}
+
+.san-icon--first-circle:before {
+    content:"\ec67"
+}
+
+.san-icon--previous-circle:before {
+    content:"\ec68"
+}
+
+.san-icon--stop-circle:before {
+    content:"\ec69"
+}
+
+.san-icon--play-circle:before {
+    content:"\ec6a"
+}
+
+.san-icon--pause-circle:before {
+    content:"\ec6b"
+}
+
+.san-icon--next-circle:before {
+    content:"\ec6c"
+}
+
+.san-icon--last-circle:before {
+    content:"\ec6d"
+}
+
+.san-icon--forward-circle:before {
+    content:"\ec6e"
+}
+
+.san-icon--eject-circle:before {
+    content:"\ec6f"
+}
+
+.san-icon--crop:before {
+    content:"\ec70"
+}
+
+.san-icon--frame-expand:before {
+    content:"\ec71"
+}
+
+.san-icon--frame-contract:before {
+    content:"\ec72"
+}
+
+.san-icon--focus:before {
+    content:"\ec73"
+}
+
+.san-icon--transform:before {
+    content:"\ec74"
+}
+
+.san-icon--grid:before {
+    content:"\ec75"
+}
+
+.san-icon--grid-crossed:before {
+    content:"\ec76"
+}
+
+.san-icon--layers:before {
+    content:"\ec77"
+}
+
+.san-icon--layers-crossed:before {
+    content:"\ec78"
+}
+
+.san-icon--toggle:before {
+    content:"\ec79"
+}
+
+.san-icon--rulers:before {
+    content:"\ec7a"
+}
+
+.san-icon--ruler:before {
+    content:"\ec7b"
+}
+
+.san-icon--funnel:before {
+    content:"\ec7c"
+}
+
+.san-icon--flip-horizontal:before {
+    content:"\ec7d"
+}
+
+.san-icon--flip-vertical:before {
+    content:"\ec7e"
+}
+
+.san-icon--flip-horizontal2:before {
+    content:"\ec7f"
+}
+
+.san-icon--flip-vertical2:before {
+    content:"\ec80"
+}
+
+.san-icon--angle:before {
+    content:"\ec81"
+}
+
+.san-icon--angle2:before {
+    content:"\ec82"
+}
+
+.san-icon--subtract:before {
+    content:"\ec83"
+}
+
+.san-icon--combine:before {
+    content:"\ec84"
+}
+
+.san-icon--intersect:before {
+    content:"\ec85"
+}
+
+.san-icon--exclude:before {
+    content:"\ec86"
+}
+
+.san-icon--align-center-vertical:before {
+    content:"\ec87"
+}
+
+.san-icon--align-right:before {
+    content:"\ec88"
+}
+
+.san-icon--align-bottom:before {
+    content:"\ec89"
+}
+
+.san-icon--align-left:before {
+    content:"\ec8a"
+}
+
+.san-icon--align-center-horizontal:before {
+    content:"\ec8b"
+}
+
+.san-icon--align-top:before {
+    content:"\ec8c"
+}
+
+.san-icon--square:before {
+    content:"\ec8d"
+}
+
+.san-icon--plus-square:before {
+    content:"\ec8e"
+}
+
+.san-icon--minus-square:before {
+    content:"\ec8f"
+}
+
+.san-icon--percent-square:before {
+    content:"\ec90"
+}
+
+.san-icon--arrow-up-square:before {
+    content:"\ec91"
+}
+
+.san-icon--arrow-down-square:before {
+    content:"\ec92"
+}
+
+.san-icon--arrow-left-square:before {
+    content:"\ec93"
+}
+
+.san-icon--arrow-right-square:before {
+    content:"\ec94"
+}
+
+.san-icon--chevron-up-square:before {
+    content:"\ec95"
+}
+
+.san-icon--chevron-down-square:before {
+    content:"\ec96"
+}
+
+.san-icon--chevron-left-square:before {
+    content:"\ec97"
+}
+
+.san-icon--chevron-right-square:before {
+    content:"\ec98"
+}
+
+.san-icon--check-square:before {
+    content:"\ec99"
+}
+
+.san-icon--cross-square:before {
+    content:"\ec9a"
+}
+
+.san-icon--menu-square:before {
+    content:"\ec9b"
+}
+
+.san-icon--prohibited:before {
+    content:"\ec9c"
+}
+
+.san-icon--circle:before {
+    content:"\ec9d"
+}
+
+.san-icon--radio-button:before {
+    content:"\ec9e"
+}
+
+.san-icon--ligature:before {
+    content:"\ec9f"
+}
+
+.san-icon--text-format:before {
+    content:"\eca0"
+}
+
+.san-icon--text-format-remove:before {
+    content:"\eca1"
+}
+
+.san-icon--text-size:before {
+    content:"\eca2"
+}
+
+.san-icon--bold:before {
+    content:"\eca3"
+}
+
+.san-icon--italic:before {
+    content:"\eca4"
+}
+
+.san-icon--underline:before {
+    content:"\eca5"
+}
+
+.san-icon--strikethrough:before {
+    content:"\eca6"
+}
+
+.san-icon--highlight:before {
+    content:"\eca7"
+}
+
+.san-icon--text-align-left:before {
+    content:"\eca8"
+}
+
+.san-icon--text-align-center:before {
+    content:"\eca9"
+}
+
+.san-icon--text-align-right:before {
+    content:"\ecaa"
+}
+
+.san-icon--text-align-justify:before {
+    content:"\ecab"
+}
+
+.san-icon--line-spacing:before {
+    content:"\ecac"
+}
+
+.san-icon--indent-increase:before {
+    content:"\ecad"
+}
+
+.san-icon--indent-decrease:before {
+    content:"\ecae"
+}
+
+.san-icon--text-wrap:before {
+    content:"\ecaf"
+}
+
+.san-icon--pilcrow:before {
+    content:"\ecb0"
+}
+
+.san-icon--direction-ltr:before {
+    content:"\ecb1"
+}
+
+.san-icon--direction-rtl:before {
+    content:"\ecb2"
+}
+
+.san-icon--page-break:before {
+    content:"\ecb3"
+}
+
+.san-icon--page-break2:before {
+    content:"\ecb4"
+}
+
+.san-icon--sort-alpha-asc:before {
+    content:"\ecb5"
+}
+
+.san-icon--sort-alpha-desc:before {
+    content:"\ecb6"
+}
+
+.san-icon--sort-numeric-asc:before {
+    content:"\ecb7"
+}
+
+.san-icon--sort-numeric-desc:before {
+    content:"\ecb8"
+}
+
+.san-icon--sort-amount-asc:before {
+    content:"\ecb9"
+}
+
+.san-icon--sort-amount-desc:before {
+    content:"\ecba"
+}
+
+.san-icon--sort-time-asc:before {
+    content:"\ecbb"
+}
+
+.san-icon--sort-time-desc:before {
+    content:"\ecbc"
+}
+
+.san-icon--sigma:before {
+    content:"\ecbd"
+}
+
+.san-icon--pencil-line:before {
+    content:"\ecbe"
+}
+
+.san-icon--hand:before {
+    content:"\ecbf"
+}
+
+.san-icon--pointer-up:before {
+    content:"\ecc0"
+}
+
+.san-icon--pointer-right:before {
+    content:"\ecc1"
+}
+
+.san-icon--pointer-down:before {
+    content:"\ecc2"
+}
+
+.san-icon--pointer-left:before {
+    content:"\ecc3"
+}
+
+.san-icon--finger-tap:before {
+    content:"\ecc4"
+}
+
+.san-icon--fingers-tap:before {
+    content:"\ecc5"
+}
+
+.san-icon--reminder:before {
+    content:"\ecc6"
+}
+
+.san-icon--fingers-crossed:before {
+    content:"\ecc7"
+}
+
+.san-icon--fingers-victory:before {
+    content:"\ecc8"
+}
+
+.san-icon--gesture-zoom:before {
+    content:"\ecc9"
+}
+
+.san-icon--gesture-pinch:before {
+    content:"\ecca"
+}
+
+.san-icon--fingers-scroll-horizontal:before {
+    content:"\eccb"
+}
+
+.san-icon--fingers-scroll-vertical:before {
+    content:"\eccc"
+}
+
+.san-icon--fingers-scroll-left:before {
+    content:"\eccd"
+}
+
+.san-icon--fingers-scroll-right:before {
+    content:"\ecce"
+}
+
+.san-icon--hand2:before {
+    content:"\eccf"
+}
+
+.san-icon--pointer-up2:before {
+    content:"\ecd0"
+}
+
+.san-icon--pointer-right2:before {
+    content:"\ecd1"
+}
+
+.san-icon--pointer-down2:before {
+    content:"\ecd2"
+}
+
+.san-icon--pointer-left2:before {
+    content:"\ecd3"
+}
+
+.san-icon--finger-tap2:before {
+    content:"\ecd4"
+}
+
+.san-icon--fingers-tap2:before {
+    content:"\ecd5"
+}
+
+.san-icon--reminder2:before {
+    content:"\ecd6"
+}
+
+.san-icon--gesture-zoom2:before {
+    content:"\ecd7"
+}
+
+.san-icon--gesture-pinch2:before {
+    content:"\ecd8"
+}
+
+.san-icon--fingers-scroll-horizontal2:before {
+    content:"\ecd9"
+}
+
+.san-icon--fingers-scroll-vertical2:before {
+    content:"\ecda"
+}
+
+.san-icon--fingers-scroll-left2:before {
+    content:"\ecdb"
+}
+
+.san-icon--fingers-scroll-right2:before {
+    content:"\ecdc"
+}
+
+.san-icon--fingers-scroll-vertical3:before {
+    content:"\ecdd"
+}
+
+.san-icon--border-style:before {
+    content:"\ecde"
+}
+
+.san-icon--border-all:before {
+    content:"\ecdf"
+}
+
+.san-icon--border-outer:before {
+    content:"\ece0"
+}
+
+.san-icon--border-inner:before {
+    content:"\ece1"
+}
+
+.san-icon--border-top:before {
+    content:"\ece2"
+}
+
+.san-icon--border-horizontal:before {
+    content:"\ece3"
+}
+
+.san-icon--border-bottom:before {
+    content:"\ece4"
+}
+
+.san-icon--border-left:before {
+    content:"\ece5"
+}
+
+.san-icon--border-vertical:before {
+    content:"\ece6"
+}
+
+.san-icon--border-right:before {
+    content:"\ece7"
+}
+
+.san-icon--border-none:before {
+    content:"\ece8"
+}
+
+.san-icon--ellipsis:before {
+    content:"\ece9"
+}
+
+
+
+
+.mdi-account-box:before {
+    content: "\f105";
+}
+
+.mdi-account-box-outline:before {
+    content: "\f106";
+}
+
+.mdi-account-check:before {
+    content: "\f107";
+}
+
+.mdi-account-circle:before {
+    content: "\f108";
+}
+
+.mdi-account-convert:before {
+    content: "\f109";
+}
+
+.mdi-account-key:before {
+    content: "\f10a";
+}
+
+.mdi-account-location:before {
+    content: "\f10b";
+}
+
+.mdi-account-minus:before {
+    content: "\f10c";
+}
+
+.mdi-account-multiple:before {
+    content: "\f10d";
+}
+
+.mdi-account-multiple-outline:before {
+    content: "\f10e";
+}
+
+.mdi-account-multiple-plus:before {
+    content: "\f10f";
+}
+
+.mdi-account-network:before {
+    content: "\f110";
+}
+
+.mdi-account-off:before {
+    content: "\f111";
+}
+
+.mdi-account-outline:before {
+    content: "\f112";
+}
+
+.mdi-account-plus:before {
+    content: "\f113";
+}
+
+.mdi-account-remove:before {
+    content: "\f114";
+}
+
+.mdi-account-search:before {
+    content: "\f115";
+}
+
+.mdi-account-star:before {
+    content: "\f116";
+}
+
+.mdi-account-star-variant:before {
+    content: "\f117";
+}
+
+.mdi-account-switch:before {
+    content: "\f118";
+}
+
+.mdi-adjust:before {
+    content: "\f119";
+}
+
+.mdi-air-conditioner:before {
+    content: "\f11a";
+}
+
+.mdi-airballoon:before {
+    content: "\f11b";
+}
+
+.mdi-airplane:before {
+    content: "\f11c";
+}
+
+.mdi-airplane-off:before {
+    content: "\f11d";
+}
+
+.mdi-airplay:before {
+    content: "\f11e";
+}
+
+.mdi-alarm:before {
+    content: "\f11f";
+}
+
+.mdi-alarm-check:before {
+    content: "\f120";
+}
+
+.mdi-alarm-multiple:before {
+    content: "\f121";
+}
+
+.mdi-alarm-off:before {
+    content: "\f122";
+}
+
+.mdi-alarm-plus:before {
+    content: "\f123";
+}
+
+.mdi-album:before {
+    content: "\f124";
+}
+
+.mdi-alert:before {
+    content: "\f125";
+}
+
+.mdi-alert-box:before {
+    content: "\f126";
+}
+
+.mdi-alert-circle:before {
+    content: "\f127";
+}
+
+.mdi-alert-octagon:before {
+    content: "\f128";
+}
+
+.mdi-alert-outline:before {
+    content: "\f129";
+}
+
+.mdi-alpha:before {
+    content: "\f12a";
+}
+
+.mdi-alphabetical:before {
+    content: "\f12b";
+}
+
+.mdi-amazon:before {
+    content: "\f12c";
+}
+
+.mdi-amazon-clouddrive:before {
+    content: "\f12d";
+}
+
+.mdi-ambulance:before {
+    content: "\f12e";
+}
+
+.mdi-anchor:before {
+    content: "\f12f";
+}
+
+.mdi-android:before {
+    content: "\f130";
+}
+
+.mdi-android-debug-bridge:before {
+    content: "\f131";
+}
+
+.mdi-android-studio:before {
+    content: "\f132";
+}
+
+.mdi-apple:before {
+    content: "\f133";
+}
+
+.mdi-apple-finder:before {
+    content: "\f134";
+}
+
+.mdi-apple-ios:before {
+    content: "\f135";
+}
+
+.mdi-apple-mobileme:before {
+    content: "\f136";
+}
+
+.mdi-apple-safari:before {
+    content: "\f137";
+}
+
+.mdi-appnet:before {
+    content: "\f138";
+}
+
+.mdi-apps:before {
+    content: "\f139";
+}
+
+.mdi-archive:before {
+    content: "\f13a";
+}
+
+.mdi-arrange-bring-forward:before {
+    content: "\f13b";
+}
+
+.mdi-arrange-bring-to-front:before {
+    content: "\f13c";
+}
+
+.mdi-arrange-send-backward:before {
+    content: "\f13d";
+}

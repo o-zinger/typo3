@@ -1,0 +1,27 @@
+{
+  "name": "blueways/remote-jobs",
+  "description": " - ",
+  "license": "GPL-2.0-or-later",
+  "type": "typo3-cms-extension",
+  "authors": [
+    {
+      "name": "blueways",
+      "email": "no-email@given.com"
+    }
+  ],
+  "require": {
+
+  },
+
+  "extra": {
+    "typo3/cms": {
+      "extension-key": "remote_jobs"
+    }
+  },
+  "autoload": {
+    "psr-4": {
+      "Blueways\\RemoteJobs\\":  "Classes"
+    }
+  },
+  "version": "dev-local"
+}

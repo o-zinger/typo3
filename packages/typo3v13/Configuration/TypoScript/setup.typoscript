@@ -1,0 +1,13 @@
+@import 'EXT:fluid_styled_content/Configuration/TypoScript/setup.typoscript'
+@import 'EXT:linearicons_typo3/Configuration/TypoScript/setup.typoscript'
+@import 'EXT:typo3v13/Configuration/TypoScript/Setup/*.typoscript'
+
+config.contentObjectExceptionHandler = 0
+
+lib.contentElement {
+   settings {
+      media {
+         popup.linkParams.ATagParams.dataWrap = data-fancybox="{$styles.content.textmedia.linkWrap.lightboxRelAttribute}" data-caption="{file:current:description}" title="{file:current:title}" rel="lightbox[{file:current:uid_foreign}]"
+      }
+   }
+}

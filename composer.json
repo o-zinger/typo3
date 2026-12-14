@@ -1,0 +1,41 @@
+{
+	"name": "typo3/typo3v13",
+	"description": "TYPO3 CMS Base Distribution",
+	"license": "GPL-2.0-or-later",
+	"type": "project",
+	"config": {
+		"allow-plugins": {
+			"helhum/dotenv-connector": true,
+			"typo3/class-alias-loader": true,
+			"typo3/cms-composer-installers": true,
+			"php-http/discovery": true
+		},
+		"policy": {
+			"advisories": {
+				"block": false
+			}
+		}
+	},
+	"require": {
+		"typo3/cms-base-distribution": "^14.3",
+		"georgringer/news": "^14.1",
+		"ksu/typo3v13": "@dev",
+		"ksu/linearicons-typo3": "@dev",
+		"friendsoftypo3/content-blocks": "^2.4",
+		"blueways/remote-jobs": "@dev",
+		"typo3/cms-scheduler": "^14.3"
+	},
+	"repositories": [
+		{
+			"type": "path",
+			"url": "packages/*",
+			"options": {
+				"symlink": true
+			}
+		}
+
+	],
+	"require-dev": {
+		"typo3/dev-companion": "@dev"
+	}
+}

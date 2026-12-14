@@ -1,0 +1,27 @@
+{
+  "name": "ksu/typo3v13",
+  "description": " - ",
+  "license": "GPL-2.0-or-later",
+  "type": "typo3-cms-extension",
+  "authors": [
+    {
+      "name": "blueways",
+      "email": "no-email@given.com"
+    }
+  ],
+  "require": {
+
+  },
+
+  "extra": {
+    "typo3/cms": {
+      "extension-key": "typo3v13"
+    }
+  },
+  "autoload": {
+    "psr-4": {
+      "KSU\\Typo3v13\\":  "Classes"
+    }
+  },
+  "version": "dev-local"
+}

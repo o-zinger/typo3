@@ -1,0 +1,335 @@
+
+<style>
+    .slider-wrapper {
+        max-width: 1200px;
+        width: 100%;
+        position: relative;
+        overflow: hidden;
+    }
+
+    .slider-track {
+        display: flex;
+        gap: 20px;
+        transition: transform 0.5s ease-in-out;
+    }
+
+    .slide {
+        min-width: calc((100% - 40px) / 3);
+        min-height:390px;
+        height: auto;
+        aspect-ratio: 4/3;
+        display: flex;
+        flex-direction: column;
+        align-items: baseline;
+        justify-content: flex-start;
+        position: relative;
+        overflow: hidden;
+        background: #eceded;
+    }
+
+    .slide::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: linear-gradient(45deg, transparent, rgba(255, 255, 255, 0.1));
+    }
+
+
+    .nav-button {
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        background: rgba(255, 255, 255, 0.75);
+        border: none;
+        width: 50px;
+        height: 50px;
+        border-radius: 50%;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1.5em;
+        color: #e30513;
+        transition: all 0.3s ease;
+        z-index: 10;
+      /*  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);*/
+    }
+    .news-image{
+        height:200px;
+        width: 100%;
+        object-fit: cover;
+    }
+
+    .nav-button:hover {
+        background: white;
+        transform: translateY(-50%) scale(1.1);
+    }
+
+    .nav-button.prev {
+        left: 10px;
+    }
+
+    .nav-button.next {
+        right: 10px;
+    }
+
+    .controls {
+        display: flex;
+        justify-content: center;
+        gap: 15px;
+        margin-top: 30px;
+    }
+
+    .control-btn {
+        padding: 12px 24px;
+        border: none;
+        border-radius: 25px;
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        color: white;
+        font-size: 1em;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+    }
+
+    .control-btn:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 6px 20px rgba(102, 126, 234, 0.6);
+    }
+
+    .control-btn:active {
+        transform: translateY(0);
+    }
+
+    .dots {
+        display: flex;
+        justify-content: center;
+        gap: 10px;
+        padding-bottom: .5rem;
+        margin-top: 1rem;
+    }
+
+    .dot {
+        width: 12px;
+        height: 12px;
+        border-radius: 50%;
+        background: #ddd;
+        cursor: pointer;
+        transition: all 0.3s ease;
+    }
+
+    .dot.active {
+        background: #e30513;
+        transform: scale(1.3);
+    }
+    .readmoreNewsSl{
+        position:relative;
+        z-index:100;
+        color:#4a4949!important;
+    }
+    .readmoreNewsSl:hover{
+        text-decoration:underline;
+    }
+    .news-list-date-sliserNews{
+        margin-top: .5rem;
+        color: #4a4949;
+        font-size: 0.8rem;
+        font-weight: bold;
+    }
+    .text--sliserNews{
+        padding: .5rem 1rem 0 1rem;
+    }
+    h3 {
+        padding: 0;
+        margin:0!important;
+    }
+
+    @media (max-width: 768px) {
+        .slide {
+            min-width: 100%;
+        }
+        .slider-wrapper {
+            padding: 0!important;
+            width: 100%;
+            max-width:360px;
+        }
+
+    }
+</style>
+
+
+    <f:if condition="{data.contents} || {data.show_contents} != 1">
+        <f:if condition="{data.show_contents} == 1">
+            <div class="contentCarouselText">{data.contents -> f:format.html()}</div>
+        </f:if>
+    </f:if>
+<div class="record_news_slider">
+    <div class="slider-wrapper ">
+        <button class="nav-button prev" onclick="prevSlide()"><i class="fas fa-chevron-left"></i></button>
+        <button class="nav-button next" onclick="nextSlide()"><i class="fas fa-chevron-right"></i></button>
+
+        <div class="slider-track" id="sliderTrack">
+            <f:for each="{data.record_select}" as="newsItem">
+                <div class="slide slide_news">
+                    <f:if condition="{newsItem.CType} == 'textmedia' ">
+                        <f:then>
+                            <f:for each="{ksu:getContentImages(contentUid: newsItem.uid)}" as="fileReference" iteration="iterator">
+                                <f:if condition="{iterator.isFirst}">
+                                    <f:image
+                                            image="{fileReference}"
+                                            maxWidth="300"
+                                            class="news-image"
+                                            alt="{fileReference.alternative}"
+                                            title="{fileReference.title}" />
+                                </f:if>
+                            </f:for>
+                        </f:then>
+                        <f:else if="{newsItem.fal_media}">
+                            <f:for each="{ksu:getNewsImages(newsUid: newsItem.uid)}" as="fileReference" iteration="iterator">
+                                <f:if condition="{iterator.isFirst}">
+                                    <f:image
+                                            image="{fileReference}"
+                                            maxWidth="300"
+                                            class="news-image"
+                                            alt="{fileReference.alternative}"
+                                            title="{fileReference.title}" />
+                                </f:if>
+                            </f:for>
+                        </f:else>
+                    </f:if>
+                        <div class="text--sliserNews">
+                            <span class="news-list-date-sliserNews">
+                                 <f:if condition="{newsItem.datetime}">
+                                    <f:then>
+                                        <f:format.date >{newsItem.datetime}</f:format.date>
+                                    </f:then>
+                                    <f:else if="{newsItem.tstamp}">
+                                         <f:format.date >{newsItem.tstamp}</f:format.date>
+                                    </f:else>
+                                </f:if>
+                            </span>
+
+                            <h3>
+                                <f:if condition="{newsItem.header}">
+                                    <f:then>
+                                        <f:link.page  class="readmoreNewsSl" pageUid="{newsItem.pid}">
+                                            {newsItem.header}
+                                        </f:link.page>
+                                    </f:then>
+                                    <f:else if="{newsItem.title}">
+                                        <f:variable name="detailPid">/news/artikel/</f:variable>
+                                        <a class="readmoreNewsSl" href="{detailPid}{newsItem.path_segment}">
+                                            {newsItem.title}
+                                        </a>
+                                    </f:else>
+                                </f:if>
+                            </h3>
+
+                            <f:comment>
+                                <h3>{newsItem.title}</h3>
+                                <p>{newsItem.teaser}</p>
+                                {newsItem.bodytext -> f:format.html()}
+                            </f:comment>
+                        </div>
+                </div>
+            </f:for>
+        </div>
+        <div class="dots" id="dots"></div>
+    </div>
+
+    <f:if condition="{data.contents} || {data.show_contents} != 1">
+        <f:if condition="{data.show_contents} != 1">
+            <div class="contentCarouselText">{data.contents -> f:format.html()}</div>
+        </f:if>
+    </f:if>
+
+<script>
+
+    const track = document.getElementById('sliderTrack');
+    const slides = document.querySelectorAll('.slide_news');
+    const dotsContainer = document.getElementById('dots');
+
+    let currentIndex = 0;
+    //let autoPlayInterval;
+    let isPlaying = true;
+    const totalSlides = slides.length;
+    const visibleSlides = 3;
+    const maxIndex = totalSlides - visibleSlides;
+
+    for (let i = 0; i <= maxIndex; i++) {
+        const dot = document.createElement('div');
+        dot.className = 'dot';
+        if (i === 0) dot.classList.add('active');
+        dot.onclick = () => goToSlide(i);
+        dotsContainer.appendChild(dot);
+    }
+
+    const dots = document.querySelectorAll('.dot');
+
+    function updateSlider() {
+        const slideWidth = slides[0].offsetWidth;
+        const gap = 20;
+        const offset = -(currentIndex * (slideWidth + gap));
+        track.style.transform = `translateX(${offset}px)`;
+
+        // Update dots
+        dots.forEach((dot, i) => {
+            dot.classList.toggle('active', i === currentIndex);
+        });
+    }
+
+    function nextSlide() {
+        currentIndex = (currentIndex + 1) > maxIndex ? 0 : currentIndex + 1;
+        updateSlider();
+    }
+
+    function prevSlide() {
+        currentIndex = (currentIndex - 1) < 0 ? maxIndex : currentIndex - 1;
+        updateSlider();
+    }
+
+    function goToSlide(index) {
+        currentIndex = index;
+        updateSlider();
+        resetAutoPlay();
+    }
+
+   function startAutoPlay() {
+        autoPlayInterval = setInterval(nextSlide, 3000);
+        isPlaying = true;
+    }
+
+    function stopAutoPlay() {
+        clearInterval(autoPlayInterval);
+        isPlaying = false;
+    }
+
+    function toggleAutoPlay() {
+        if (isPlaying) {
+            stopAutoPlay();
+        } else {
+            startAutoPlay();
+        }
+    }
+
+    function resetAutoPlay() {
+        if (isPlaying) {
+            stopAutoPlay();
+            startAutoPlay();
+        }
+    }
+
+    function resetSlider() {
+        currentIndex = 0;
+        updateSlider();
+
+    }
+
+    window.addEventListener('resize', updateSlider);
+
+</script>
+
+</div>

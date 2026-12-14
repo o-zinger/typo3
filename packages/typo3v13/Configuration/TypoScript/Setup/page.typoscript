@@ -1,0 +1,99 @@
+
+
+##############
+#### PAGE ####
+##############
+page = PAGE
+page {
+    typeNum = 0
+    #shortcutIcon = EXT:{$extKey}/Resources/Public/Icons/favicon.ico
+
+    10 = FLUIDTEMPLATE
+    10 {
+       templateName = Default
+       partialRootPaths.10 = EXT:{$extKey}/Resources/Private/Partials/Page/
+       layoutRootPaths.10 = EXT:{$extKey}/Resources/Private/Layouts/Page/
+       templateRootPaths.10 = EXT:{$extKey}/Resources/Private/Templates/Page/
+
+    dataProcessing {
+
+      15 = TYPO3\CMS\Frontend\DataProcessing\FilesProcessor
+      15 {
+        references.fieldName = media
+         as = slide
+      }
+
+      20 = TYPO3\CMS\Frontend\DataProcessing\DatabaseQueryProcessor
+      20 {
+        table = tt_content
+        orderBy = sorting
+        where = colPos = 0
+        as = mainContent
+      }
+
+      30 = TYPO3\CMS\Frontend\DataProcessing\DatabaseQueryProcessor
+      30 {
+        table = tt_content
+        orderBy = sorting
+        where = colPos = 1
+        as = sidebar
+      }
+
+      40 = TYPO3\CMS\Frontend\DataProcessing\MenuProcessor
+      40 {
+        levels = 5
+        includeSpacer = 0
+        excludeUidList = 80,651
+        as = mainNavigation
+      }
+
+      13 = TYPO3\CMS\Frontend\DataProcessing\LanguageMenuProcessor
+      13 {
+        languages = auto
+        as = languagenavigation
+      }
+
+        14 = TYPO3\CMS\Frontend\DataProcessing\MenuProcessor
+        14 {
+          levels = 2
+          excludeUidList = 80,7
+          includeSpacer = 0
+          as = sitemap
+        }
+
+        60 = TYPO3\CMS\Frontend\DataProcessing\MenuProcessor
+        60 {
+        special = rootline
+        special.range = 0|-1
+        includeNotInMenu = 0
+        as = breadcrumb
+      }
+    }
+    }
+
+    meta {
+
+    }
+
+    includeCSSLibs {
+    }
+
+    includeCSS {
+         fancybox = EXT:{$extKey}/Resources/Public/Css/vendor/fancybox.css
+         main = EXT:{$extKey}/Resources/Public/Css/dist/Main.css
+    }
+
+    includeJS {
+
+    }
+
+    includeJSFooterlibs {
+        fancybox = EXT:{$extKey}/Resources/Public/JavaScript/vendor/fancybox.js
+    }
+
+    includeJSFooter {
+
+    }
+}
+
+

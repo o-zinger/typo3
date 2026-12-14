@@ -1,0 +1,159 @@
+
+
+<f:asset.css identifier="content-block-css-blueways-blueways/carousel" href="{cb:assetPath()}/frontend.css"/>
+
+<f:if condition="{data.contents} || {data.show_contents} != 1">
+    <f:if condition="{data.show_contents} == 1">
+        <div class="contentCarouselText">{data.contents -> f:format.html()}</div>
+    </f:if>
+</f:if>
+
+<div id="c{data.uid}" class="frame-wrapperCarousel frame-{data.frame_class} frame-type-{data.CType} frame-layout-{data.layout}{f:if(condition: data.space_before_class, then: ' frame-space-before-{data.space_before_class}')}{f:if(condition: data.space_after_class, then: ' frame-space-after-{data.space_after_class}')}">
+
+    <div class="tt-content-carousel" style="max-height: {data.height}px"  data-carousel>
+        <button class="tt-content-carousel-button prev" data-carousel-button="prev"><i class=" fas fa-chevron-left"></i></button>
+        <button class="tt-content-carousel-button next" data-carousel-button="next"><i class="fas fa-chevron-right"></i></button>
+        <ul data-slides>
+            <f:for each="{data.carousel}" as="carousel" iteration="iter">
+                <f:if condition="{carousel.image}">
+
+                    <li class="slide tt-content-slide " {f:if(condition: iter.isFirst, then: 'data-active')}>
+                    <f:for each="{carousel.image}" as="file">
+                        <f:if condition="{file.link}">
+                            <f:then>
+                                <f:link.typolink parameter="{file.link}">
+                                    <f:image   image="{file}" alt="{file.alternative}" />
+                                </f:link.typolink>
+                            </f:then>
+                            <f:else>
+                                <a rel="lightbox{data.uid}" data-fancybox="lightbox{data.uid}" href="{f:uri.image(image: file, maxWidth: 1600)}"  data-caption="{file.description}">
+                                    <f:image style="max-height: {data.height}px"  image="{file}" alt="{file.alternative}" />
+                                </a>
+                            </f:else>
+                        </f:if>
+
+                        <f:if condition="{file.description}">
+                            <figcaption style="padding-top:.5rem" class="imgCaption">
+                                {file.description}
+                            </figcaption>
+                        </f:if>
+                    </f:for>
+                    <span class="mediaCarousel_h1">{carousel.title}</span>
+                    </li>
+
+                </f:if>
+            </f:for>
+        </ul>
+
+            <f:if condition="{data.carousel->f:count()} > 1">
+                <ul class="tt-content-carousel-dots" data-dots>
+                    <f:for each="{data.carousel}" as="carousel" iteration="dotIter">
+                        <li data-dot="{dotIter.index}" class="{f:if(condition: dotIter.isFirst, then: 'active-dot')}"></li>
+                    </f:for>
+                </ul>
+            </f:if>
+
+    </div>
+
+    <f:if condition="{data.contents} || {data.show_contents} != 1">
+        <f:if condition="{data.show_contents} != 1">
+            <div class="contentCarouselText">{data.contents -> f:format.html()}</div>
+        </f:if>
+    </f:if>
+</div>
+
+<script>
+
+    document.addEventListener("DOMContentLoaded", () => {
+        const carousels = document.querySelectorAll("[data-carousel]");
+
+        carousels.forEach(carousel => {
+            const slides = carousel.querySelector("[data-slides]");
+            const buttons = carousel.querySelectorAll("[data-carousel-button]");
+            const dots = carousel.querySelectorAll("[data-dot]");
+
+            function updateCarouselHeight() {
+                const activeSlide = slides.querySelector("[data-active]");
+                if (!activeSlide) return;
+
+                const img = activeSlide.querySelector("img");
+                if (!img) return;
+
+                const setHeight = () => {
+                    const height = img.getBoundingClientRect().height;
+                    carousel.style.height = `${height}px`;
+                };
+
+                if (img.complete) {
+                    setHeight();
+                } else {
+                    img.addEventListener("load", setHeight);
+                }
+            }
+
+            function changeSlide(newIndex) {
+                const current = slides.querySelector("[data-active]");
+                if (current) delete current.dataset.active;
+
+                slides.children[newIndex].dataset.active = true;
+                updateCarouselHeight();
+                updateActiveDot(newIndex);
+            }
+
+            function updateActiveDot(index) {
+                dots.forEach(dot => dot.classList.remove("active-dot"));
+                if (dots[index]) dots[index].classList.add("active-dot");
+            }
+
+            buttons.forEach(button => {
+                button.addEventListener("click", () => {
+                    const offset = button.dataset.carouselButton === "next" ? 1 : -1;
+                    const activeSlide = slides.querySelector("[data-active]");
+                    let newIndex = [...slides.children].indexOf(activeSlide) + offset;
+
+                    if (newIndex < 0) newIndex = slides.children.length - 1;
+                    if (newIndex >= slides.children.length) newIndex = 0;
+
+                    changeSlide(newIndex);
+                });
+            });
+
+            dots.forEach(dot => {
+                dot.addEventListener("click", () => {
+                    const dotIndex = Number(dot.dataset.dot);
+                    changeSlide(dotIndex);
+                });
+            });
+
+            // Key navigation
+            document.addEventListener("keydown", (e) => {
+                if (e.key !== "ArrowLeft" && e.key !== "ArrowRight") return;
+
+                const offset = e.key === "ArrowRight" ? 1 : -1;
+                const activeSlide = slides.querySelector("[data-active]");
+                let newIndex = [...slides.children].indexOf(activeSlide) + offset;
+
+                if (newIndex < 0) newIndex = slides.children.length - 1;
+                if (newIndex >= slides.children.length) newIndex = 0;
+
+                changeSlide(newIndex);
+            });
+
+            // Initial height update after all images loaded
+            const images = slides.querySelectorAll("img");
+            let loaded = 0;
+            images.forEach(img => {
+                if (img.complete) {
+                    loaded++;
+                } else {
+                    img.addEventListener("load", () => {
+                        loaded++;
+                        if (loaded === images.length) updateCarouselHeight();
+                    });
+                }
+            });
+
+            if (loaded === images.length) updateCarouselHeight();
+        });
+    });
+</script>

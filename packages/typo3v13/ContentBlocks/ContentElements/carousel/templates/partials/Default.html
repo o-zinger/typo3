@@ -1,0 +1,334 @@
+
+    <style>
+        iframe{
+            width:100%;
+            min-height: 600px;
+        }
+        .video-embed-item{
+            width:100%;
+            height: auto;
+        }
+        .carousel {
+            width: 100%;
+            height: 650px;
+            position: relative;
+            border-radius:0;
+        }
+
+        .carousel > ul {
+            margin: 0;
+            padding: 0;
+            list-style: none;
+        }
+
+        .slide {
+            position: absolute;
+            inset: 0;
+            opacity: 0;
+            transition: 200ms opacity ease-in-out;
+            transition-delay: 200ms;
+            background: #fff;
+        }
+        img.video-embed-item{
+            object-fit: cover;
+        }
+
+        .slide[data-active] {
+            opacity: 1;
+            z-index: 1;
+            transition-delay: 0ms;
+        }
+
+        .carousel-button {
+            position: absolute;
+            z-index: 2;
+            background: none;
+            border: none;
+            font-size: 2rem;
+            top: 50%;
+            transform: translateY(-50%);
+            color: rgba(255, 255, 255, .5);
+            cursor: pointer;
+            border-radius: .25rem;
+            padding: 0 .5rem;
+            background-color: rgba(0, 0, 0, .1);
+        }
+
+        .carousel-button:hover,
+        .carousel-button:focus {
+            color: white;
+            background-color: rgba(0, 0, 0, .2);
+        }
+
+        .carousel-button:focus {
+            outline: 1px solid black;
+        }
+
+        .carousel-button.prev {
+            left: 1rem;
+        }
+
+        .carousel-button.next {
+            right: 1rem;
+        }
+
+        /* Dots navigation */
+        .carousel-dots {
+            position: absolute;
+            bottom: 1rem;
+            left: 50%;
+            transform: translateX(-50%);
+            z-index: 2;
+            display: flex;
+            gap: 0.5rem;
+        }
+
+        .carousel-dot {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background-color: rgba(155, 155, 255, 0.5);
+            border: none;
+            cursor: pointer;
+            padding: 0;
+            transition: background-color 200ms ease-in-out;
+        }
+
+        .carousel-dot:hover {
+            background-color: rgba(155, 155, 255, 0.8);
+        }
+
+        .carousel-dot[data-active] {
+            background-color: red;
+        }
+
+        .tt_content_slider_btn{
+            position: relative;
+            z-index:100;
+            top: -150px;
+            left:80%;
+        }
+        @media all and (max-width: 768px){
+            .tt_content_slider_btn{
+                position: relative;
+                z-index:100;
+                top: -100px;
+                left:25%;
+                transform: translateX(-25%);
+            }
+            iframe,.video-embed-item{
+                width:100%;
+                height: 600px;
+            }
+        }
+        .tt_content_slider_btn i{margin-left: 1rem}
+        .tt_content_slider_text{
+            padding: .5rem;
+            position: absolute;
+            top: 50%;
+            left:50%;
+            transform: translate(-50%, -50%);
+            background-color: rgba(155, 155, 155, 0.8);
+            color:#fff}
+    </style>
+
+<f:if condition="{data.contents} || {data.show_contents} != 1">
+    <f:if condition="{data.show_contents} == 1">
+        <div class="contentCarouselText">{data.contents -> f:format.html()}</div>
+    </f:if>
+</f:if>
+
+
+<f:if condition="{data.width} == full">
+    <f:then>
+        <style>
+            body{
+                overflow-x: hidden;
+            }
+            .default_slider .fullWidthCarousel{
+                width: 100vw;
+                height: auto; /* overflow-y: hidden;*/
+                position: relative;
+                border-radius: 0;
+                aspect-ratio:16/9;
+            }
+
+            @media (min-width: 1024px) {
+                .default_slider .fullWidthCarousel{
+                    width: 100vw;
+                    height: auto; /* overflow-y: hidden;*/
+                    position: relative;
+                    border-radius: 0;
+                    left: calc(-100vw / 2 + 550px);
+                    aspect-ratio:16/9;
+                }
+            }
+        </style>
+    </f:then>
+    <f:else>
+
+
+    </f:else>
+</f:if>
+
+<div class="default_slider">
+    <div class="carousel {f:if(condition: '{data.width} == full', then: 'fullWidthCarousel', else: '')}"
+         data-carousel
+         id="carousel-{data.uid}"
+    <f:if condition="{data.height}">
+        style="height:{data.height}px"
+    </f:if>>
+    <button class="carousel-button prev" data-carousel-button="prev"><i class="fas fa-chevron-left"></i>left</button>
+    <button class="carousel-button next" data-carousel-button="next"><i class="fas fa-chevron-right"></i>right</button>
+    <ul data-slides>
+        <f:for each="{data.slider}" as="slide" iteration="iter">
+            <li class="slide"
+                {f:if(condition: iter.isFirst, then: 'data-active')}>
+
+            <div style="width:100%; aspect-ratio:16/9;">
+                <f:for each="{slide.image}" as="file">
+                    <f:media  style="{f:if(condition: '{data.width} == full', then: 'height:100%; width:100%;', else: 'height:{data.height}px;')}" class="video-embed-item" file="{file}" width="{dimensions.width}" height="{dimensions.height}" alt="{file.alternative}" title="{file.title}" additionalConfig="{loop: '1', autoplay: '1', fullscreen: 1, controls: 0, rel: 0}"/>
+                </f:for>
+            </div>
+
+            <f:if condition="{slide.title} || {slide.subline} || {slide.button.url}">
+                <div class="tt_content_slider_text {slide.overlay_position} anim delay-1" >
+                    <f:if condition="{slide.title}">
+                        <h3 class="tt_content_slider_title  {f:if(condition: '!{slide.color}', then: 'gr', else: '')} " style="color:{slide.color}">{slide.title}</h3>
+                    </f:if>
+                    <f:if condition="{slide.subline}">
+                        subline <span class="tt_content_slider_subline  " style="color: {slide.color_subtext}">{slide.subline}</span>
+                    </f:if>
+                    <f:if condition="{slide.button.url}">
+                        <f:then>
+                            <f:link.typolink class="button tt_content_slider_btn" parameter="{slide.button}">
+                              {slide.link_text}<i class="fas fa-chevron-right">right</i>
+                            </f:link.typolink>
+                        </f:then>
+                        <f:else> </f:else>
+                    </f:if>
+                </div>
+            </f:if>
+
+            </li>
+        </f:for>
+    </ul>
+
+    <!-- Dots navigation -->
+    <div class="carousel-dots" data-carousel-dots>
+        <f:for each="{data.slider}" as="slide" iteration="iter">
+            <button class="carousel-dot" data-carousel-dot="{iter.index}" {f:if(condition: iter.isFirst, then: 'data-active')}></button>
+        </f:for>
+    </div>
+</div>
+</div>
+
+<f:if condition="{data.contents} || {data.show_contents} != 1">
+    <f:if condition="{data.show_contents} != 1">
+        <div class="contentCarouselText">{data.contents -> f:format.html()}</div>
+    </f:if>
+</f:if>
+<script>
+    document.querySelectorAll("video").forEach(video => {
+        video.removeAttribute("controls");
+    });
+
+    document.addEventListener("DOMContentLoaded", () => {
+        const slider = document.querySelector("[data-slides]");
+        if (!slider) return;
+
+        function restartAnimations(activeSlide) {
+            const items = activeSlide.querySelectorAll(".anim");
+
+            items.forEach((el) => {
+
+                el.classList.remove("run");
+                void el.offsetWidth;
+
+                el.classList.add("run");
+            });
+        }
+
+
+        const initialActive = slider.querySelector(".slide[data-active]");
+        if (initialActive) restartAnimations(initialActive);
+
+
+        const observer = new MutationObserver((mutations) => {
+            for (const m of mutations) {
+                if (m.type === "attributes" && m.attributeName === "data-active") {
+                    const slide = m.target;
+                    if (slide.hasAttribute("data-active")) {
+                        restartAnimations(slide);
+                    }
+                }
+            }
+        });
+
+        slider.querySelectorAll(".slide").forEach((slide) => {
+            observer.observe(slide, { attributes: true });
+        });
+    });
+
+</script>
+
+    <script>
+        (function() {
+            'use strict';
+
+            const carousels = document.querySelectorAll("[data-carousel]");
+
+            carousels.forEach(function(carousel) {
+                const buttons = carousel.querySelectorAll("[data-carousel-button]");
+                const slides = carousel.querySelector("[data-slides]");
+                const dots = carousel.querySelectorAll("[data-carousel-dot]");
+
+                function changeSlide(newIndex) {
+                    const activeSlide = slides.querySelector("[data-active]");
+                    const activeDot = carousel.querySelector(".carousel-dot[data-active]");
+
+                    if (newIndex < 0) newIndex = slides.children.length - 1;
+                    if (newIndex >= slides.children.length) newIndex = 0;
+
+                    slides.children[newIndex].dataset.active = true;
+                    delete activeSlide.dataset.active;
+
+                    if (dots.length > 0) {
+                        dots[newIndex].dataset.active = true;
+                        delete activeDot.dataset.active;
+                    }
+                }
+
+                buttons.forEach(function(button) {
+                    button.addEventListener("click", function() {
+                        const offset = button.dataset.carouselButton === "next" ? 1 : -1;
+                        const activeSlide = slides.querySelector("[data-active]");
+                        const newIndex = Array.from(slides.children).indexOf(activeSlide) + offset;
+                        changeSlide(newIndex);
+                    });
+                });
+
+                dots.forEach(function(dot, index) {
+                    dot.addEventListener("click", function() {
+                        changeSlide(index);
+                    });
+                });
+
+                carousel.setAttribute('tabindex', '0');
+                carousel.addEventListener("keydown", function(e) {
+                    if (e.key === "ArrowLeft") {
+                        e.preventDefault();
+                        const activeSlide = slides.querySelector("[data-active]");
+                        const currentIndex = Array.from(slides.children).indexOf(activeSlide);
+                        changeSlide(currentIndex - 1);
+                    } else if (e.key === "ArrowRight") {
+                        e.preventDefault();
+                        const activeSlide = slides.querySelector("[data-active]");
+                        const currentIndex = Array.from(slides.children).indexOf(activeSlide);
+                        changeSlide(currentIndex + 1);
+                    }
+                });
+            });
+        })();
+    </script>
+

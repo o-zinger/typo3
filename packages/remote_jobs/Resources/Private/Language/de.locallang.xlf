@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<xliff version="1.0">
+		<file source-language="en" target-language="de" datatype="plaintext" original="messages" date="2019-12-18UTC11:50:400" product-name="bw_smh_conferences_base">
+		<body>
+            <trans-unit id="tx_remotejobs_domain_model_job.h2" xml:space="tx_remotejobs_domain_model_job.h2">
+                <source>Latest Job offer</source>
+                <target>Aktuelle Stellenausschreibungen</target>
+            </trans-unit>
+            <trans-unit id="tx_remotejobs_domain_model_job.readmore" xml:space="tx_remotejobs_domain_model_job.readmore">
+                <source>read more</source>
+                <target>weiterlesen</target>
+            </trans-unit>
+            <trans-unit id="tx_remotejobs_domain_model_job.nojobs" xml:space="tx_remotejobs_domain_model_job.nojobs">
+                <source>No job offers at the moment</source>
+                <target>Derzeit keine Stellenangebote </target>
+            </trans-unit>
+            <trans-unit id="tx_remotejobs_domain_model_job.nojobs" xml:space="tx_remotejobs_domain_model_job.tx_remotejobs_domain_model_job">
+                <source>Job offers at the moment</source>
+                <target>Stellenangebote </target>
+            </trans-unit>
+            <trans-unit id="tx_remotejobs_domain_model_job.date" xml:space="tx_remotejobs_domain_model_job.date">
+                <source>Date</source>
+                <target>Datum</target>
+            </trans-unit>
+            <trans-unit id="tx_remotejobs_domain_model_job.anytime" xml:space="tx_remotejobs_domain_model_job.anytime">
+                <source>Anytime</source>
+                <target>Jederzeit</target>
+            </trans-unit>
+		</body>
+	</file>
+</xliff>

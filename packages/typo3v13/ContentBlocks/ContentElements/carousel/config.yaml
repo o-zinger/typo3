@@ -1,0 +1,202 @@
+name: blueways/carousel
+typeName: blueways_carousel
+basics:
+  - TYPO3/Appearance
+  - TYPO3/LinksD
+group: Blueways
+prefixFields: true
+prefixType: full
+fields:
+  -
+    identifier: TYPO3/Header
+    useExistingField: true
+    type: Basic
+    label: 'Titel'
+  - identifier: select_slider
+    type: Select
+    label: Slider type
+    onChange: 'reload'
+    description: 'auswählen und speichern'
+    renderType: selectSingle
+    default: ' '
+    items:
+      - label: 'Default Sliders'
+        value: 0
+      - label: 'News/Records Slider'
+        value: 1
+      - label: 'Halle und das Salz: Bilder carousel'
+        value: 2
+      - label: 'Halle und das Salz: Text carousel'
+        value: 3
+  - identifier: height
+    type: Text
+    label: Max height
+    description: Carousel Höhe Dekstop, px
+    size: 1
+    displayCond:
+      AND:
+        displayCond: 'FIELD:blueways_carousel_select_slider:IN:0,2'
+  - identifier: width
+    type: Select
+    label: Content Slider with full width
+    description: Content Slider with full width, px
+    renderType: selectSingle
+    items:
+      - label: 'Content Slider mit Standardbreite'
+        value: default
+      - label: 'Inhalts-Slider in voller Breite'
+        value: full
+    displayCond:
+      AND:
+        displayCond: 'FIELD:blueways_carousel_select_slider:=:0'
+  #Content Slider with full width
+  - identifier: record_select
+    type: Relation
+    label: Records
+    description: Insert Records
+    allowed: 'tt_content,tx_news_domain_model_news'
+    foreign_table: 'tx_news_domain_model_news'
+    maxitems: 10
+    suggestOptions:
+      tx_news_domain_model_news:
+        additionalSearchFields: 'title, bodytext, uid'
+        addWhere: 'AND tx_news_domain_model_news.l10n_parent > 0'
+      tt_content:
+        additionalSearchFields: 'header, bodytext, uid'
+        addWhere: 'AND tx_news_domain_model_news.l10n_parent > 0'
+    behaviour:
+      allowLanguageSynchronization: true
+    displayCond:
+      AND:
+        - 'FIELD:blueways_carousel_select_slider:=:1'
+  - identifier: carousel
+    label: Content-Slider
+    type: Collection
+    labelField: title
+    appearance:
+      collapseAll: true
+      levelLinksPosition: both
+    behaviour:
+      allowLanguageSynchronization: true
+    displayCond:
+      AND:
+        - 'FIELD:blueways_carousel_select_slider:=:2'
+    fields:
+      - identifier: image
+        type: File
+        allowed: common-image-types
+        maxitems: 1
+        appearance: file
+        extendedPalette: true
+        label: Slide Bilder
+      - identifier: title
+        type: Text
+        label: Slide Titel
+  - identifier: slider
+    label: Content-Slider-Default
+    type: Collection
+    labelField: title
+    appearance:
+      collapseAll: true
+      levelLinksPosition: both
+    behaviour:
+      allowLanguageSynchronization: true
+    displayCond:
+      AND:
+        - 'FIELD:blueways_carousel_select_slider:=:0'
+    fields:
+      - identifier: image
+        type: File
+        allowed: common-media-types
+        maxitems: 1
+        appearance: file
+        extendedPalette: true
+        label: Slide Bilder
+      - identifier: title
+        type: Text
+        label: Headline
+      - identifier: palette_1
+        type: Palette
+        label: Headline  Formatierung
+        description: Headline Formatierung description
+        fields:
+         - identifier: subline
+           type: Textarea
+           label: Subline text
+         - identifier: color
+           type: Color
+           label: Headline Text color
+           size: 10
+           default: '#ffffff'
+           valuePicker:
+             items:
+               - [ 'Red', '#e30513' ]
+               - [ 'Gray', '#373737' ]
+               - ['White', '#ffffff']
+         - identifier: color_subtext
+           type: Color
+           label: Subline Text color
+           size: 5
+           default: '#ffffff'
+           valuePicker:
+             items:
+               - [ 'Red', '#e30513' ]
+               - [ 'Gray', '#373737' ]
+         - identifier: overlay_position
+           type: Select
+           label: Position
+           renderType: selectSingle
+           items:
+             - label: 'Left'
+               value: left
+             - label: 'Center'
+               value: center
+             - label: 'Right'
+               value: right
+      - identifier: button
+        type: Link
+        label: 'Button'
+        autocomplete: true
+        default: ' '
+        allowedTypes:
+          - page
+          - url
+          - file
+          - email
+          - telephone
+        required: false
+      - identifier: link_text
+        type: Text
+        label: Link text
+        default: 'Mehr erfahren '
+        placeholder: 'Mehr erfahren '
+
+  - identifier: carousel_with_test
+    label: Content-Slider-Test
+    type: Collection
+    labelField: title
+    appearance:
+      collapseAll: true
+      levelLinksPosition: both
+    behaviour:
+      allowLanguageSynchronization: true
+    displayCond:
+      AND:
+        - 'FIELD:blueways_carousel_select_slider:=:3'
+    fields:
+      - identifier: title
+        type: Text
+        label: Slide Titel
+      - identifier: content
+        type: Textarea
+        label: Text von Slide
+  - identifier: contents
+    type: Textarea
+    label: Inhalte
+    enableRichtext: true
+    richtextConfiguration: full
+  - identifier: show_contents
+    type: Checkbox
+    label: Inhalt oben anzeigen
+    renderType: checkboxToggle
+    default: 0

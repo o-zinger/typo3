@@ -1,0 +1,11 @@
+ <header class="shadow-sm mb-8 bg-blue-50 text-black-500  justify-evenly flex gap-6  items-center-safe ">
+    <f:if condition="{data.san_icon} || {data.san_icon_withoutIcons}">
+        <span class="linearicons {data.san_icon}"> </span>
+    </f:if>
+     <f:if condition="{data.title}">
+         <h1 class="text-4xl" >{data.title}</h1>
+     </f:if>
+     <f:if condition="{data.subtitle}">
+         <h2 class="text-2xl">{data.subtitle}</h2>
+     </f:if>
+ </header>
